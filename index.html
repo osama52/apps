@@ -5,196 +5,379 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Osama Talat | Mobile App Developer</title>
 <meta name="description" content="Osama Talat is a senior freelance mobile app developer and team lead based in Pakistan, working with Tecshield. He builds apps in React Native, Expo and Flutter, with backend, design and web work.">
+<link rel="canonical" href="https://osama52.github.io/apps/">
+<meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://osama52.github.io/apps/">
+<meta property="og:title" content="Osama Talat | Mobile App Developer">
+<meta property="og:description" content="Senior freelance app developer and team lead. Mobile apps in React Native, Expo and Flutter, plus the backend, design and web work behind them.">
+<meta property="og:image" content="https://osama52.github.io/apps/assets/osama-profile.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/osama-avatar.jpg" type="image/jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add("js");
+  try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") d.setAttribute("data-theme", t); } catch (e) {}
+})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Osama Talat","jobTitle":"Mobile App Developer","url":"https://osama52.github.io/apps/","image":"https://osama52.github.io/apps/assets/osama-profile.jpg","worksFor":{"@type":"Organization","name":"Tecshield"},"address":{"@type":"PostalAddress","addressCountry":"PK"},"sameAs":["https://www.fiverr.com/osama3","https://www.upwork.com/freelancers/~01e9617c4bccc3cb2b"]}
+</script>
 <style>
 :root{
-  --night:#120f2e; --deep:#0c0a22; --panel:#1c1747; --panel2:#241e5a; --line:#352d78; --text:#f3f1ff; --soft:#b6b0dc;
-  --violet:#7b5cff; --sun:#ffc533; --mint:#3ee6a8; --pink:#ff5c8a;
-  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif; --body:'Figtree','Segoe UI',system-ui,sans-serif;
+  --bg:#f6f6f3; --bg-2:#efefea; --surface:#ffffff; --surface-2:#f3f3ef;
+  --line:#e3e3dc; --line-2:#d2d2ca; --text:#111114; --muted:#585862; --faint:#8b8b93;
+  --accent:#2350d6; --accent-soft:#e8edfc; --ok:#13804a; --ok-soft:#e3f3ea;
+  --ink:#111114; --ink-text:#ffffff;
+  --tint-a:#ecebe5; --tint-b:#e2efe9; --device:#0e0f12;
+  --shadow-sm:0 1px 2px rgba(17,17,20,.05),0 1px 1px rgba(17,17,20,.03);
+  --shadow-md:0 1px 2px rgba(17,17,20,.04),0 8px 24px -8px rgba(17,17,20,.12);
+  --shadow-lg:0 2px 4px rgba(17,17,20,.04),0 30px 60px -24px rgba(17,17,20,.28);
+  --sans:'Geist',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --serif:'Instrument Serif',ui-serif,Georgia,serif;
+  --mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --r-lg:24px; --r-md:16px; --r-sm:10px;
+  color-scheme:light;
+}
+[data-theme="dark"]{
+  --bg:#0d0e11; --bg-2:#121418; --surface:#15171b; --surface-2:#1b1e23;
+  --line:#25282f; --line-2:#343842; --text:#eceef2; --muted:#a3a8b4; --faint:#7a7f8b;
+  --accent:#8aa6ff; --accent-soft:#1a2240; --ok:#4ade80; --ok-soft:#12291c;
+  --ink:#eceef2; --ink-text:#0d0e11;
+  --tint-a:#17181c; --tint-b:#111c18; --device:#050506;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.4);
+  --shadow-md:0 1px 2px rgba(0,0,0,.4),0 8px 24px -8px rgba(0,0,0,.6);
+  --shadow-lg:0 2px 4px rgba(0,0,0,.4),0 30px 60px -24px rgba(0,0,0,.8);
   color-scheme:dark;
 }
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:radial-gradient(1200px 700px at 80% -10%,#2b2170 0%,transparent 60%),radial-gradient(900px 600px at -10% 30%,#1f1a5c 0%,transparent 60%),var(--night);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;transition:background-color .3s,color .3s}
 a{color:inherit}
-img{max-width:100%;height:auto}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.skip{position:absolute;left:16px;top:-48px;z-index:80;background:var(--sun);color:#221a00;font-weight:700;padding:10px 14px;border-radius:10px;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:16px;top:-60px;z-index:90;background:var(--ink);color:var(--ink-text);font-weight:600;padding:10px 14px;border-radius:10px;text-decoration:none}
 .skip:focus{top:12px}
+.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.eyebrow::before{content:"";width:18px;height:1px;background:currentColor;opacity:.6}
 
-.site-header{position:sticky;top:0;z-index:50;background:rgba(12,10,34,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.site-header .wrap{display:flex;align-items:center;gap:14px 22px;min-height:66px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-.brand{display:flex;align-items:center;gap:10px}
-.avatar-btn{border:0;padding:0;background:none;cursor:pointer;border-radius:50%;line-height:0;display:inline-flex;text-decoration:none}
-.avatar-btn .me{width:38px;height:38px;border-radius:50%;object-fit:cover;padding:2px;background:conic-gradient(from 200deg,var(--violet),var(--pink),var(--sun),var(--mint),var(--violet));box-shadow:0 0 16px rgba(123,92,255,.55);cursor:zoom-in}
-.logo{font-family:var(--display);font-weight:800;font-size:23px;text-decoration:none;display:flex;align-items:center;gap:10px}
-.nav-toggle{display:none;margin-left:auto;font:inherit;font-weight:700;font-size:15px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
-nav{display:flex;gap:22px;margin-left:auto;font-weight:600;color:var(--soft);font-size:15px;flex-wrap:wrap}
-nav a{text-decoration:none}
-nav a:hover{color:var(--text)}
-.progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:transparent}
-.progress b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sun),var(--pink));box-shadow:0 0 12px var(--sun)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--violet);color:#fff;font-weight:700;padding:13px 22px;border-radius:14px;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:var(--body);box-shadow:0 5px 0 #4a31c9;transition:transform .12s,box-shadow .12s;white-space:nowrap}
-.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #4a31c9}
-.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #4a31c9}
-.btn.sun{background:var(--sun);color:#221a00;box-shadow:0 5px 0 #b98a0b}
-.btn.sun:hover{box-shadow:0 7px 0 #b98a0b}.btn.sun:active{box-shadow:0 1px 0 #b98a0b}
-.btn.ghost{background:transparent;border:2px solid var(--line);box-shadow:none;color:var(--text)}
-.btn.ghost:hover{border-color:var(--soft);box-shadow:none}
-.site-header .btn{padding:10px 18px;font-size:15px}
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s,background-color .3s}
+.site-header.scrolled{border-bottom-color:var(--line)}
+@supports not (background:color-mix(in srgb,red 50%,blue)){.site-header{background:var(--bg)}}
+.site-header .wrap{display:flex;align-items:center;gap:10px 24px;min-height:64px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.avatar-btn{border:0;padding:0;background:none;cursor:zoom-in;border-radius:50%;line-height:0;display:inline-flex}
+.avatar-btn img{width:34px;height:34px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line-2)}
+.logo{font-weight:600;font-size:16px;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--muted);font-weight:500}
+nav{display:flex;gap:4px;font-size:15px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);padding:6px 12px;border-radius:999px;transition:color .15s,background-color .15s}
+nav a:hover{color:var(--text);background:var(--surface-2)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.icon-btn{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;transition:border-color .15s,background-color .15s}
+.icon-btn:hover{border-color:var(--line-2)}
+.icon-btn svg{width:17px;height:17px}
+.icon-btn .moon{display:none}
+[data-theme="dark"] .icon-btn .sun{display:none}
+[data-theme="dark"] .icon-btn .moon{display:block}
+.nav-toggle{display:none;font:inherit;font-size:14px;font-weight:500;height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}
+.progress b{display:block;height:100%;width:0;background:var(--accent);opacity:.8}
 
-.hero{padding:56px 0 40px}
-.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:44px;align-items:center}
-.tag{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--mint);font-size:15px;margin-bottom:16px}
-.tag::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint);animation:blink 1.6s infinite}
-@keyframes blink{50%{opacity:.25}}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(42px,6vw,78px);line-height:.97;letter-spacing:-.025em;text-wrap:balance}
-.lead{color:var(--soft);margin:22px 0 28px;max-width:52ch;font-size:18px}
-.cta{display:flex;flex-wrap:wrap;gap:14px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));justify-content:start;gap:10px 12px;margin-top:30px;max-width:520px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:0}
-.stat b{display:block;font-family:var(--display);font-size:28px;line-height:1;font-variant-numeric:tabular-nums}
-.stat span{font-size:13px;color:var(--soft)}
-.stat.live b{color:var(--mint)}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:15px;font-weight:500;line-height:1;padding:13px 20px;border-radius:999px;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .2s ease,background-color .2s,border-color .2s,box-shadow .2s}
+.btn svg{width:16px;height:16px;transition:transform .2s ease}
+.btn:hover svg{transform:translateX(2px)}
+.btn-primary{background:var(--ink);color:var(--ink-text);box-shadow:var(--shadow-sm)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:var(--shadow-md)}
+.btn-secondary{background:var(--surface);color:var(--text);border-color:var(--line)}
+.btn-secondary:hover{border-color:var(--line-2);transform:translateY(-1px)}
+.btn-sm{padding:10px 16px;font-size:14px}
 
-.showcase{position:relative;border-radius:30px;background:linear-gradient(160deg,#2a2178,#151140);border:2px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8),inset 0 0 60px rgba(123,92,255,.25);overflow:hidden;min-height:420px;padding:32px;display:flex;align-items:center;justify-content:center}
-.icon-stage{list-style:none;padding:0;margin:0;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:16px 12px}
-.icon-card{background:rgba(12,10,34,.42);border:1px solid var(--line);border-radius:22px;padding:16px 10px 14px;text-align:center;transform:translateY(var(--lift,0)) rotate(var(--tilt,0deg));transition:transform .2s ease,border-color .2s}
-.icon-card:nth-child(1){--lift:8px;--tilt:-3deg}
-.icon-card:nth-child(2){--lift:-6px;--tilt:2deg}
-.icon-card:nth-child(3){--lift:10px;--tilt:-1deg}
-.icon-card:nth-child(4){--lift:-4px;--tilt:3deg}
-.icon-card:nth-child(5){--lift:6px;--tilt:-2deg}
-.icon-card:nth-child(6){--lift:-8px;--tilt:2deg}
-.icon-card:hover{transform:translateY(-4px) rotate(0deg);border-color:var(--sun)}
-.icon-card img{width:72px;height:72px;border-radius:18px;display:block;margin:0 auto 10px;box-shadow:0 10px 22px -10px rgba(0,0,0,.7)}
-.icon-card span{display:block;font-family:var(--display);font-weight:800;font-size:15px;line-height:1.15}
+/* Hero */
+.hero{position:relative;isolation:isolate;padding:72px 0 56px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 70% 40%,#000 10%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 70% 40%,#000 10%,transparent 75%);opacity:.7}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--text);background:var(--surface);border:1px solid var(--line);padding:6px 12px 6px 10px;border-radius:999px;box-shadow:var(--shadow-sm);margin-bottom:26px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px var(--ok-soft)}
+h1{font-weight:600;font-size:clamp(40px,6.4vw,76px);line-height:1;letter-spacing:-.045em;text-wrap:balance}
+h1 .serif{font-size:1.08em;letter-spacing:-.02em}
+.lead{color:var(--muted);margin:24px 0 32px;max-width:52ch;font-size:18.5px;line-height:1.6}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:0;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);max-width:520px}
+.stat{flex:1 1 0;min-width:0;padding-right:16px}
+.stat + .stat{padding-left:20px;border-left:1px solid var(--line)}
+.stat b{display:block;font-size:34px;font-weight:600;letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:14px;color:var(--muted);line-height:1.35;margin-top:4px}
+.stat.live b{color:var(--ok)}
 
-section{padding:70px 0 20px}
-section[id],.final[id]{scroll-margin-top:92px}
-.kicker{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
-.kicker small{font-weight:700;color:var(--sun);font-size:15px}
-h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
-#about h2{margin-bottom:24px}
-.sub{color:var(--soft);max-width:60ch;margin:8px 0 30px}
+.hero-visual{position:relative;display:grid;place-items:center;padding:24px 0;min-height:560px}
+.hero-visual::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--accent-soft) 0%,transparent 68%);z-index:-1}
 
-.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
-.app{position:relative;border-radius:28px;padding:28px;display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,var(--violet),#4a2fd6);overflow:hidden}
-.app.b{background:linear-gradient(135deg,#ff5c8a,#b8336a)}
-.app img{width:116px;height:116px;border-radius:28px;flex:none;border:4px solid rgba(255,255,255,.9);box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
-.app h3{font-family:var(--display);font-size:30px;line-height:1.05;margin-bottom:4px}
-.app p{opacity:.92}
-.app .store{background:#fff}
-.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.stack span{font-size:12px;font-weight:700;background:rgba(12,10,34,.28);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 9px}
-.store{display:inline-flex;align-items:center;gap:7px;margin-top:8px;font-weight:700;font-size:14px;color:#05261a;background:var(--mint);padding:7px 12px;border-radius:10px;text-decoration:none;align-self:flex-start;white-space:nowrap}
-.store::before{content:"";width:0;height:0;border-left:8px solid #05261a;border-top:5px solid transparent;border-bottom:5px solid transparent}
-.store:hover{filter:brightness(1.08)}
+/* Devices */
+.phone{position:relative;width:clamp(232px,24vw,272px);aspect-ratio:9/19;border-radius:46px;background:var(--device);padding:9px;box-shadow:var(--shadow-lg),inset 0 0 0 1.5px #2b2d33,inset 0 0 0 3px #000}
+.phone::before{content:"";position:absolute;top:19px;left:50%;transform:translateX(-50%);width:30%;height:22px;border-radius:999px;background:#000;z-index:3}
+.phone::after{content:"";position:absolute;right:-3px;top:24%;width:3px;height:62px;border-radius:0 3px 3px 0;background:#1d1f24}
+.screen{position:relative;height:100%;border-radius:38px;overflow:hidden;background:var(--surface);display:flex;flex-direction:column}
+.home{background:linear-gradient(180deg,#f2f3f7 0%,#e6e9f1 100%);padding:58px 16px 18px;color:#111114}
+[data-theme="dark"] .home{background:linear-gradient(180deg,#1a1d24 0%,#0f1115 100%);color:#eceef2}
+.home-label{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.55;margin:0 4px 14px}
+.home-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 8px}
+.home-grid li{text-align:center;min-width:0}
+.home-grid img{width:100%;max-width:58px;aspect-ratio:1;margin:0 auto 6px;border-radius:22%;box-shadow:0 4px 10px -4px rgba(0,0,0,.35)}
+.home-grid span{display:block;font-size:10.5px;font-weight:500;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home-card{margin-top:auto;background:rgba(255,255,255,.72);border:1px solid rgba(17,17,20,.06);border-radius:20px;padding:12px;display:flex;gap:10px;align-items:center}
+[data-theme="dark"] .home-card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08)}
+.home-card img{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}
+.home-card b{display:block;font-size:12.5px;font-weight:600;line-height:1.2}
+.home-card span{display:block;font-size:11px;opacity:.65;line-height:1.3}
 
-.app-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
-.app-card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:20px;display:flex;gap:16px;align-items:flex-start;transition:transform .15s,border-color .15s}
-.app-card:hover{transform:translateY(-3px);border-color:var(--violet)}
-.app-card img{width:72px;height:72px;border-radius:18px;flex:none;box-shadow:0 10px 22px -10px rgba(0,0,0,.7)}
-.app-card h3{font-family:var(--display);font-size:22px;line-height:1.15}
-.app-card p{color:var(--soft);font-size:15px;margin-top:4px}
-.app-card .stack span{background:var(--panel2);border-color:var(--line);color:var(--soft)}
-h3.mini{font-family:var(--display);font-size:22px;margin-top:40px}
+.float-card{position:absolute;z-index:4;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow-md);font-size:13px;line-height:1.3;display:flex;align-items:center;gap:10px;max-width:220px}
+.float-card b{display:block;font-weight:600;font-size:13.5px}
+.float-card span{color:var(--muted)}
+.float-card .icons{display:flex;flex:none}
+.float-card .icons img{width:30px;height:30px;border-radius:8px;box-shadow:0 0 0 2px var(--surface)}
+.float-card .icons img + img{margin-left:-8px}
+.float-a{left:0;top:7%}
+.float-b{right:0;top:54%}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
 
-.about{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:28px}
-.about img{width:180px;height:180px;border-radius:50%;object-fit:cover;padding:5px;background:conic-gradient(from 200deg,var(--violet),var(--pink),var(--sun),var(--mint),var(--violet));box-shadow:0 0 24px rgba(123,92,255,.45)}
-.about p{color:var(--soft);max-width:58ch}
+/* Tech strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
+.strip .wrap{display:flex;align-items:center;gap:14px 36px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+.strip p{font-size:14px;color:var(--muted);flex:none}
+.strip ul{display:flex;flex-wrap:wrap;gap:10px 28px}
+.strip li{font-weight:600;font-size:16px;letter-spacing:-.01em;color:var(--text);opacity:.78}
 
-.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.skill-group{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:20px}
-.skill-group h3{font-family:var(--display);font-size:22px;margin-bottom:12px}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{background:var(--panel2);border:2px solid var(--line);border-radius:14px;padding:8px 28px 8px 12px;font-weight:700;position:relative}
-.chips li::after{content:"";position:absolute;right:8px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:2px;background:var(--c,var(--violet));box-shadow:0 0 8px var(--c,var(--violet))}
-.chips li:nth-child(3n+2){--c:var(--sun)}.chips li:nth-child(3n){--c:var(--mint)}
-.note{color:var(--soft);margin-top:18px;max-width:70ch}
-.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
-.services li{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;font-weight:700}
+/* Sections */
+section{padding:112px 0 0}
+section[id]{scroll-margin-top:80px}
+.section-head{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;align-items:end;margin-bottom:48px}
+.section-head.stack{grid-template-columns:1fr;max-width:680px}
+h2{font-weight:600;font-size:clamp(32px,4.4vw,52px);letter-spacing:-.04em;line-height:1.04;margin-top:14px;text-wrap:balance}
+.sub{color:var(--muted);max-width:52ch;font-size:18px}
 
-.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s;position:relative}
-.steps::before{content:"";position:absolute;left:8%;right:8%;top:34px;border-top:3px dashed var(--line)}
-.steps li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;counter-increment:s}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--sun);color:#221a00;font-family:var(--display);font-weight:800;font-size:22px;margin-bottom:14px;box-shadow:0 4px 0 #b98a0b}
-.steps h3{font-family:var(--display);font-size:21px;line-height:1.1;margin-bottom:6px}
-.steps p{color:var(--soft);font-size:16px}
+/* Featured */
+.features{display:grid;gap:28px}
+.feature{display:grid;grid-template-columns:1.1fr 1fr;background:var(--surface);border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.feature:nth-child(even) .feature-media{order:2}
+.feature-media{position:relative;display:grid;place-items:center;padding:48px 32px;min-height:440px;background:var(--tint-a);overflow:hidden}
+.feature-media.green{background:var(--tint-b)}
+.feature-media::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line-2) 1px,transparent 1px);background-size:18px 18px;opacity:.55;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000,transparent 70%);mask-image:radial-gradient(circle at 50% 50%,#000,transparent 70%)}
+.feature-body{padding:48px 44px;display:flex;flex-direction:column;justify-content:center}
+.feature-top{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.feature-top img{width:56px;height:56px;border-radius:14px;box-shadow:var(--shadow-sm),0 0 0 1px var(--line)}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:500;color:var(--ok);background:var(--ok-soft);padding:4px 10px;border-radius:999px}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.feature h3{font-size:clamp(28px,3vw,36px);font-weight:600;letter-spacing:-.035em;line-height:1.1}
+.feature p{color:var(--muted);margin-top:12px;font-size:17.5px;max-width:44ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.tags li{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:7px;padding:4px 8px;line-height:1.3}
+.feature .btn{margin-top:28px;align-self:flex-start}
+.play{width:15px;height:15px}
 
-.final{margin:80px 0 0;background:linear-gradient(135deg,#2a2178,#120f2e);border-top:1px solid var(--line)}
-.final .wrap{padding-top:70px;padding-bottom:70px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
-.final h2{font-size:clamp(36px,5vw,60px)}
-.final p{color:var(--soft);max-width:48ch;margin-top:10px}
-.reach{display:grid;gap:12px}
-.reach .btn{width:100%}
+/* TV device */
+.tv{position:relative;width:min(100%,420px);z-index:1}
+.tv-frame{aspect-ratio:16/9.4;background:var(--device);border-radius:14px;padding:9px;box-shadow:var(--shadow-lg),inset 0 0 0 1.5px #2b2d33}
+.tv-screen{height:100%;border-radius:6px;background:radial-gradient(ellipse at 50% 30%,#26272d,#0a0a0c 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#f1f1f3;text-align:center;padding:12px}
+.tv-screen img{width:clamp(56px,18%,80px);border-radius:16px;box-shadow:0 10px 30px -8px rgba(0,0,0,.8)}
+.tv-screen b{font-size:clamp(16px,2.4vw,22px);font-weight:600;letter-spacing:-.02em;line-height:1}
+.tv-screen span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.55}
+.tv-stand{width:34%;height:16px;margin:0 auto;background:linear-gradient(var(--line-2),transparent);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);opacity:.9}
 
-.lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(8,6,24,.78);backdrop-filter:blur(8px);opacity:0;transition:opacity .25s}
+.app-screen{background:radial-gradient(ellipse at 50% 34%,#0f3b2c 0%,#07140f 62%,#040807 100%);color:#e9f5ef;align-items:center;justify-content:center;text-align:center;padding:40px 18px;gap:12px}
+.app-screen img{width:88px;border-radius:22px;box-shadow:0 14px 40px -10px rgba(0,0,0,.9)}
+.app-screen b{font-size:19px;font-weight:600;letter-spacing:-.02em;margin-top:6px}
+.app-screen p{color:inherit;font-size:12px;opacity:.7;line-height:1.45;max-width:20ch;margin:0}
+.app-screen ul{display:flex;flex-direction:column;gap:6px;margin-top:10px;width:100%}
+.app-screen li{font-size:11px;font-weight:500;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:6px 10px}
+.feature-media .phone{z-index:1;width:clamp(200px,19vw,224px)}
+
+/* Other apps */
+.more-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:72px 0 20px;flex-wrap:wrap}
+.more-head h3{font-size:22px;font-weight:600;letter-spacing:-.02em}
+.more-head p{color:var(--muted);font-size:15px}
+.app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.app-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;box-shadow:var(--shadow-sm);transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.app-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--line-2)}
+.app-card header{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.app-card img{width:60px;height:60px;border-radius:15px;flex:none;box-shadow:0 0 0 1px var(--line)}
+.app-card h4{font-size:21px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.app-card .platform{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.app-card p{color:var(--muted);font-size:16px}
+.app-card .tags{margin-top:auto;padding-top:20px}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}
+.portrait{position:relative;border-radius:28px;overflow:hidden;background:var(--surface-2);border:1px solid var(--line);box-shadow:var(--shadow-md);max-width:420px}
+.portrait img{width:100%;aspect-ratio:1;object-fit:cover}
+.portrait figcaption{position:absolute;left:14px;bottom:14px;right:14px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.88);color:#111114;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:500}
+.about-text p{color:var(--muted);font-size:19px;line-height:1.6;max-width:52ch;margin-top:20px}
+.about-text p strong{color:var(--text);font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:36px;border-top:1px solid var(--line)}
+.facts div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+.facts dt{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.facts dd{font-weight:500;margin-top:4px;line-height:1.4}
+
+/* Skills */
+.skill-groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.skill-group{background:var(--surface);padding:28px 24px}
+.skill-group h3{font-size:15px;font-weight:600;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.skill-group h3 svg{width:18px;height:18px;color:var(--accent)}
+.skill-group ul{display:grid;gap:10px}
+.skill-group li{color:var(--muted);font-size:15.5px;display:flex;align-items:center;gap:10px}
+.skill-group li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--line-2);flex:none}
+.note{color:var(--muted);margin-top:22px;max-width:70ch;font-size:16px}
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.services li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:20px;font-weight:500;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow-sm)}
+.services svg{width:36px;height:36px;padding:8px;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
+h3.mini{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-top:64px}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{position:relative;padding:28px 28px 32px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);counter-increment:s;box-shadow:var(--shadow-sm)}
+.steps li::before{content:"0" counter(s);display:block;font-family:var(--mono);font-size:13px;color:var(--accent);margin-bottom:40px}
+.steps li::after{content:"";position:absolute;left:28px;right:28px;top:62px;height:1px;background:linear-gradient(90deg,var(--accent) 0 28px,var(--line) 28px)}
+.steps h3{font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+.steps p{color:var(--muted);font-size:16px}
+
+/* Contact */
+.contact{padding:112px 0 96px}
+.contact-card{display:grid;grid-template-columns:1fr 1fr;gap:48px;background:var(--ink);color:var(--ink-text);border-radius:32px;padding:56px;position:relative;overflow:hidden}
+.contact-card::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(120deg,#000,transparent 60%);mask-image:linear-gradient(120deg,#000,transparent 60%);pointer-events:none}
+[data-theme="dark"] .contact-card::before{background-image:linear-gradient(rgba(0,0,0,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.06) 1px,transparent 1px)}
+.contact-card > *{position:relative}
+.contact-card .eyebrow{color:inherit;opacity:.7}
+.contact-card h2{font-size:clamp(34px,5vw,58px)}
+.contact-card p{opacity:.75;max-width:40ch;margin-top:16px;font-size:18px}
+.reach{display:grid;gap:10px;align-content:center}
+.reach a{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:16px;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:background-color .2s,transform .2s;min-width:0}
+[data-theme="dark"] .reach a{background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.12)}
+.reach a:hover{background:rgba(255,255,255,.12);transform:translateY(-1px)}
+[data-theme="dark"] .reach a:hover{background:rgba(0,0,0,.08)}
+.reach .ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.1);flex:none}
+[data-theme="dark"] .reach .ico{background:rgba(0,0,0,.08)}
+.reach .ico svg{width:18px;height:18px}
+.reach .txt{min-width:0;flex:1}
+.reach small{display:block;font-size:12.5px;opacity:.65;line-height:1.3}
+.reach b{display:block;font-weight:500;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
+.reach .arrow{width:16px;height:16px;opacity:.5;flex:none;transition:transform .2s,opacity .2s}
+.reach a:hover .arrow{opacity:1;transform:translate(2px,-2px)}
+.contact-card :focus-visible{outline-color:currentColor}
+
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--text)}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(10,10,12,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transition:opacity .25s}
 .lb[hidden]{display:none}.lb.in{opacity:1}
-.lb figure{position:relative;text-align:center;transform:scale(.6) rotate(-6deg);transition:transform .35s cubic-bezier(.2,1.4,.4,1)}
+.lb figure{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:12px 12px 20px;box-shadow:var(--shadow-lg);text-align:center;transform:translateY(12px) scale(.97);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
 .lb.in figure{transform:none}
-.lb img{width:min(78vw,380px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;padding:6px;background:conic-gradient(from 200deg,var(--violet),var(--pink),var(--sun),var(--mint),var(--violet));box-shadow:0 0 60px rgba(123,92,255,.6)}
-.lb figcaption{margin-top:16px}.lb figcaption b{display:block;font-family:var(--display);font-size:30px}.lb figcaption span{color:var(--soft)}
-.lb .x{position:absolute;top:-6px;right:-6px;width:44px;height:44px;border-radius:50%;border:0;background:var(--sun);color:#221a00;font-size:26px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #b98a0b}
-footer{background:var(--deep);color:#8f89b8;padding:22px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lb img{width:min(76vw,360px);aspect-ratio:1;object-fit:cover;border-radius:20px}
+.lb figcaption{margin-top:14px}
+.lb figcaption b{display:block;font-size:20px;font-weight:600;letter-spacing:-.02em}
+.lb figcaption span{color:var(--muted);font-size:15px}
+.lb .x{position:absolute;top:20px;right:20px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#111114;font-size:22px;line-height:1;cursor:pointer;box-shadow:var(--shadow-md)}
 
-@media (max-width:980px){
-  .apps{grid-template-columns:1fr}
+/* Motion: transform-only so content is never hidden */
+@media (prefers-reduced-motion:no-preference){
+  html.motion .reveal{transform:translateY(22px);transition:transform .8s cubic-bezier(.16,.84,.3,1)}
+  html.motion .reveal.in{transform:none}
+  .hero .phone{animation:float 7s ease-in-out infinite}
+  .float-a{animation:float 7s ease-in-out -2s infinite}
+  .float-b{animation:float 7s ease-in-out -4.5s infinite}
+  @keyframes float{50%{translate:0 -8px}}
 }
-@media (max-width:900px){
-  .hero .wrap,.final .wrap,.about{grid-template-columns:1fr}
-  .about{justify-items:center;text-align:center}
-  .about p{margin-left:auto;margin-right:auto}
-  .steps,.skill-groups,.app-list{grid-template-columns:1fr}
-  .services{grid-template-columns:repeat(2,1fr)}
-  .steps::before{display:none}
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}
-  .site-header .btn{margin-left:0}
-  html.js .nav-toggle{display:inline-flex}
-  html.js nav{display:none;width:100%;flex-direction:column;gap:10px;margin:0;padding:8px 0 4px}
+
+/* Responsive */
+@media (max-width:1020px){
+  .hero .wrap{grid-template-columns:1fr;gap:24px}
+  .hero-visual{min-height:0;padding:32px 0 8px}
+  .float-a{left:4%}.float-b{right:4%}
+  .feature,.feature:nth-child(even){grid-template-columns:1fr}
+  .feature:nth-child(even) .feature-media{order:0}
+  .feature-media{min-height:380px}
+  .skill-groups{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .services{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about{grid-template-columns:1fr;gap:40px}
+  .portrait{max-width:360px}
+  .contact-card{grid-template-columns:1fr;gap:32px;padding:44px}
+}
+@media (max-width:860px){
+  html.js .nav-toggle{display:inline-flex;align-items:center}
+  html.js nav{display:none;order:5;width:100%;flex-direction:column;gap:2px;padding:8px 0 6px}
   html.js nav.open{display:flex}
-  html.js .site-header .btn{margin-left:auto}
+  html.js nav a{padding:10px 12px;font-size:16px}
+  .section-head{grid-template-columns:1fr;margin-bottom:36px}
+  .steps{grid-template-columns:1fr}
+  .app-grid{grid-template-columns:1fr}
+  section{padding-top:88px}
+  .contact{padding:88px 0 72px}
 }
 @media (max-width:560px){
-  .wrap{padding:0 16px}
-  .app{flex-direction:column;align-items:flex-start}
-  html.js .site-header .wrap{gap:10px 12px}
-  .nav-toggle{padding:8px 12px}
-  .icon-stage{grid-template-columns:repeat(2,1fr)}
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-  .stat{padding:8px 8px}
-  .stat b{font-size:22px}
-  .stat span{font-size:11px;line-height:1.3}
-  .app-card{flex-direction:column}
-  .services{grid-template-columns:1fr}
+  .wrap{padding:0 18px}
+  body{font-size:16px}
+  .hero{padding:44px 0 40px}
+  .lead{font-size:17px}
+  .stats{margin-top:32px}
+  .stat{padding-right:10px}
+  .stat + .stat{padding-left:12px}
+  .stat b{font-size:28px}
+  .stat span{font-size:12.5px}
+  .hero-visual{display:flex;flex-direction:column;align-items:center;gap:14px}
+  .float-card{position:static;max-width:none;width:100%;animation:none!important}
+  .feature-media{padding:36px 20px;min-height:0}
+  .feature-body{padding:32px 24px 36px}
+  .app-card{padding:22px}
+  .skill-groups,.services{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .facts div:nth-child(even){padding-left:0;border-left:0}
+  .contact-card{padding:32px 22px;border-radius:24px}
+  .reach a{padding:14px}
+  .strip ul{gap:8px 20px}
+  .strip li{font-size:15px}
+}
+@media (max-width:440px){
+  .header-hire{display:none}
+  .btn{padding:13px 18px}
+  .cta .btn{flex:1 1 auto}
 }
 @media (max-width:360px){
-  h1{font-size:38px}
-  .icon-card img{width:62px;height:62px}
+  .wrap{padding:0 14px}
+  .logo span{display:none}
+  .stat b{font-size:24px}
+  .phone{width:220px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *{animation:none!important;transition:none!important}
-  .icon-card,.app-card,.btn,.lb figure{transform:none!important}
+  *,*::before,*::after{animation:none!important;transition:none!important}
 }
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
+
+<header class="site-header" id="header">
   <div class="wrap">
     <div class="brand">
       <a class="avatar-btn" href="assets/osama-profile.jpg" id="open-profile" aria-haspopup="dialog" aria-controls="profile-dialog" aria-label="View profile photo">
-        <img class="me" src="assets/osama-avatar.jpg" width="38" height="38" alt="">
+        <img src="assets/osama-avatar.jpg" width="34" height="34" alt="">
       </a>
-      <a class="logo" href="#top">Osama</a>
+      <a class="logo" href="#top">Osama Talat <span>· Apps</span></a>
     </div>
-    <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" aria-label="Primary">
       <a href="#apps">Apps</a>
       <a href="#about">About</a>
@@ -202,21 +385,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <a href="#process">Process</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn" href="#contact">Hire me</a>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" id="theme-toggle" aria-label="Switch to dark theme" hidden>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="btn btn-primary btn-sm header-hire" href="#contact">Hire me</a>
+    </div>
   </div>
   <div class="progress" aria-hidden="true"><b id="bar"></b></div>
 </header>
 
 <main id="main">
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <div>
-        <p class="tag">Available for new projects</p>
-        <h1>I build apps that ship fast.</h1>
+        <p class="status"><i aria-hidden="true"></i>Available for new projects</p>
+        <h1 id="hero-title">I build apps that <span class="serif">ship fast.</span></h1>
         <p class="lead">Senior app developer and team lead. I build mobile apps in React Native, Expo and Flutter, along with the backend, design and web work behind them. I deliver fast by pairing AI tools with hands-on, human collaboration.</p>
         <div class="cta">
-          <a class="btn" href="#contact">Start a project</a>
-          <a class="btn ghost" href="#apps">See my apps</a>
+          <a class="btn btn-primary" href="#contact">Start a project
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="#apps">See my apps</a>
         </div>
         <div class="stats">
           <div class="stat"><b>6</b><span>apps featured</span></div>
@@ -224,190 +416,287 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="stat"><b>2</b><span>on web and mobile</span></div>
         </div>
       </div>
-      <aside class="showcase" aria-label="Selected apps">
-        <ul class="icon-stage">
-          <li class="icon-card"><img src="assets/splitflap.webp" width="72" height="72" alt="SplitFlap app icon"><span>SplitFlap</span></li>
-          <li class="icon-card"><img src="assets/spir-health.webp" width="72" height="72" alt="SPiR Health app icon"><span>SPiR Health</span></li>
-          <li class="icon-card"><img src="assets/fur.webp" width="72" height="72" alt="Fur app icon"><span>Fur</span></li>
-          <li class="icon-card"><img src="assets/roft.webp" width="72" height="72" alt="ROFT app icon"><span>ROFT</span></li>
-          <li class="icon-card"><img src="assets/fieldivo.webp" width="72" height="72" alt="FIELDiVO app icon"><span>FIELDiVO</span></li>
-          <li class="icon-card"><img src="assets/job-app.webp" width="72" height="72" alt="Job App icon"><span>Job App</span></li>
-        </ul>
-      </aside>
+
+      <div class="hero-visual">
+        <div class="phone" role="img" aria-label="Phone showing the six featured app icons: SplitFlap, SPiR Health, Fur, ROFT, FIELDiVO and Job App">
+          <div class="screen home">
+            <p class="home-label">Selected apps</p>
+            <ul class="home-grid">
+              <li><img src="assets/splitflap.webp" width="58" height="58" alt=""><span>SplitFlap</span></li>
+              <li><img src="assets/spir-health.webp" width="58" height="58" alt=""><span>SPiR Health</span></li>
+              <li><img src="assets/fur.webp" width="58" height="58" alt=""><span>Fur</span></li>
+              <li><img src="assets/roft.webp" width="58" height="58" alt=""><span>ROFT</span></li>
+              <li><img src="assets/fieldivo.webp" width="58" height="58" alt=""><span>FIELDiVO</span></li>
+              <li><img src="assets/job-app.webp" width="58" height="58" alt=""><span>Job App</span></li>
+            </ul>
+            <div class="home-card">
+              <img src="assets/osama-avatar.jpg" width="36" height="36" alt="">
+              <div><b>Osama Talat</b><span>App developer</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card float-a">
+          <div class="icons"><img src="assets/splitflap.webp" width="30" height="30" alt=""><img src="assets/spir-health.webp" width="30" height="30" alt=""></div>
+          <div><b>Live on Google Play</b><span>SplitFlap and SPiR Health</span></div>
+        </div>
+        <div class="float-card float-b">
+          <span class="dot" aria-hidden="true"></span>
+          <div><b>Based in Pakistan</b><span>Working with Tecshield</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section id="apps">
+  <div class="strip">
     <div class="wrap">
-      <h2>Apps</h2>
-      <p class="sub">Mobile apps I built, starting with the two I'm proudest of.</p>
-      <div class="apps">
-        <article class="app">
-          <img src="assets/splitflap.webp" width="116" height="116" alt="SplitFlap app icon">
-          <div>
+      <p>Built with</p>
+      <ul aria-label="Main technologies">
+        <li>React Native</li><li>Expo</li><li>Flutter</li><li>TypeScript</li><li>Firebase</li><li>Supabase</li><li>NestJS</li><li>Next.js</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="apps" aria-labelledby="apps-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Selected work</span>
+          <h2 id="apps-title">Apps</h2>
+        </div>
+        <p class="sub">Mobile apps I built, starting with the two I'm proudest of.</p>
+      </div>
+
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-media">
+            <div class="tv" role="img" aria-label="TV frame showing the SplitFlap app icon">
+              <div class="tv-frame">
+                <div class="tv-screen">
+                  <img src="assets/splitflap.webp" width="80" height="80" alt="">
+                  <b>SplitFlap</b>
+                  <span>Android TV</span>
+                </div>
+              </div>
+              <div class="tv-stand"></div>
+            </div>
+          </div>
+          <div class="feature-body">
+            <div class="feature-top">
+              <img src="assets/splitflap.webp" width="56" height="56" alt="SplitFlap app icon">
+              <span class="badge">Live on Google Play</span>
+            </div>
             <h3>SplitFlap</h3>
             <p>Split-flap display app for TV that shows animated text and images.</p>
-            <div class="stack"><span>Unity</span><span>C#</span><span>Android TV</span></div>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.app.splitflaptv" target="_blank" rel="noopener">Live on Google Play</a>
+            <ul class="tags" aria-label="Tech stack"><li>Unity</li><li>C#</li><li>Android TV</li></ul>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.app.splitflaptv" target="_blank" rel="noopener">
+              <svg class="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>
+              View on Google Play
+            </a>
           </div>
         </article>
-        <article class="app b">
-          <img src="assets/spir-health.webp" width="116" height="116" alt="SPiR Health app icon">
-          <div>
+
+        <article class="feature reveal">
+          <div class="feature-media green">
+            <div class="phone" role="img" aria-label="Phone frame showing the SPiR Health app icon">
+              <div class="screen app-screen">
+                <img src="assets/spir-health.webp" width="88" height="88" alt="">
+                <b>SPiR Health</b>
+                <p>Includes an AI health coach</p>
+                <ul>
+                  <li>Apple HealthKit</li>
+                  <li>Android Health Connect</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="feature-body">
+            <div class="feature-top">
+              <img src="assets/spir-health.webp" width="56" height="56" alt="SPiR Health app icon">
+              <span class="badge">Live on Google Play</span>
+            </div>
             <h3>SPiR Health</h3>
             <p>Health app that connects to Apple HealthKit and Android Health Connect and includes an AI health coach.</p>
-            <div class="stack"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>Firebase Cloud Messaging</span></div>
-            <a class="store" href="https://play.google.com/store/apps/details?id=com.spir.health" target="_blank" rel="noopener">Live on Google Play</a>
+            <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Firebase Cloud Messaging</li></ul>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.spir.health" target="_blank" rel="noopener">
+              <svg class="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>
+              View on Google Play
+            </a>
           </div>
         </article>
       </div>
-      <h3 class="mini">Other apps</h3>
-      <ul class="app-list">
-        <li class="app-card">
-          <img src="assets/fur.webp" width="72" height="72" alt="Fur app icon">
-          <div>
-            <h3>Fur</h3>
-            <p>Pet care app with AI scans for pets and their food, plus meal and care tracking.</p>
-            <div class="stack"><span>React Native</span><span>Expo</span><span>Firebase</span></div>
-          </div>
+
+      <div class="more-head reveal">
+        <h3>Other apps</h3>
+        <p>Mobile, web and backend work across four more products.</p>
+      </div>
+      <ul class="app-grid">
+        <li class="app-card reveal">
+          <header>
+            <img src="assets/fur.webp" width="60" height="60" alt="Fur app icon">
+            <div><h4>Fur</h4><span class="platform">Mobile</span></div>
+          </header>
+          <p>Pet care app with AI scans for pets and their food, plus meal and care tracking.</p>
+          <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Firebase</li></ul>
         </li>
-        <li class="app-card">
-          <img src="assets/roft.webp" width="72" height="72" alt="ROFT app icon">
-          <div>
-            <h3>ROFT</h3>
-            <p>Fitness app with personalized AI workout plans, guided workouts, nutrition tracking and progress tracking.</p>
-            <div class="stack"><span>React Native</span><span>Expo</span><span>Firebase</span></div>
-          </div>
+        <li class="app-card reveal">
+          <header>
+            <img src="assets/roft.webp" width="60" height="60" alt="ROFT app icon">
+            <div><h4>ROFT</h4><span class="platform">Mobile</span></div>
+          </header>
+          <p>Fitness app with personalized AI workout plans, guided workouts, nutrition tracking and progress tracking.</p>
+          <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Firebase</li></ul>
         </li>
-        <li class="app-card">
-          <img src="assets/fieldivo.webp" width="72" height="72" alt="FIELDiVO app icon">
-          <div>
-            <h3>FIELDiVO</h3>
-            <p>Business management platform for service businesses, covering customers, bookings, jobs, quotes and invoices on web and mobile.</p>
-            <div class="stack"><span>React Native</span><span>Expo</span><span>Next.js</span><span>NestJS</span><span>PostgreSQL</span></div>
-          </div>
+        <li class="app-card reveal">
+          <header>
+            <img src="assets/fieldivo.webp" width="60" height="60" alt="FIELDiVO app icon">
+            <div><h4>FIELDiVO</h4><span class="platform">Web and mobile</span></div>
+          </header>
+          <p>Business management platform for service businesses, covering customers, bookings, jobs, quotes and invoices on web and mobile.</p>
+          <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Next.js</li><li>NestJS</li><li>PostgreSQL</li></ul>
         </li>
-        <li class="app-card">
-          <img src="assets/job-app.webp" width="72" height="72" alt="Job App icon">
-          <div>
-            <h3>Job App</h3>
-            <p>Career and professional networking platform for posting jobs, applying, messaging and hiring, on web and mobile.</p>
-            <div class="stack"><span>React Native</span><span>Expo</span><span>Next.js</span><span>Firebase</span></div>
-          </div>
+        <li class="app-card reveal">
+          <header>
+            <img src="assets/job-app.webp" width="60" height="60" alt="Job App icon">
+            <div><h4>Job App</h4><span class="platform">Web and mobile</span></div>
+          </header>
+          <p>Career and professional networking platform for posting jobs, applying, messaging and hiring, on web and mobile.</p>
+          <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Next.js</li><li>Firebase</li></ul>
         </li>
       </ul>
     </div>
   </section>
 
-  <section id="about">
-    <div class="wrap">
-      <h2>About</h2>
-      <div class="about">
-        <img src="assets/osama-profile.jpg" width="180" height="180" alt="Osama Talat">
-        <p>I am Osama Talat, a senior freelance app developer and team lead based in Pakistan, working with Tecshield. I handle the whole project: design, mobile development, backend and web.</p>
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <figure class="portrait reveal">
+        <img src="assets/osama-profile.jpg" width="640" height="640" alt="Osama Talat" loading="lazy">
+        <figcaption><span class="dot" aria-hidden="true"></span>Available for new projects</figcaption>
+      </figure>
+      <div class="about-text reveal">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">One developer for the <span class="serif">whole project.</span></h2>
+        <p>I am <strong>Osama Talat</strong>, a senior freelance app developer and team lead based in Pakistan, working with Tecshield. I handle the whole project: design, mobile development, backend and web.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Senior app developer and team lead</dd></div>
+          <div><dt>Based in</dt><dd>Pakistan</dd></div>
+          <div><dt>Works with</dt><dd>Tecshield</dd></div>
+          <div><dt>Covers</dt><dd>Design, mobile, backend and web</dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <section id="skills">
+  <section id="skills" aria-labelledby="skills-title">
     <div class="wrap">
-      <div class="kicker"><small>Skills</small></div>
-      <h2>What I build with</h2>
-      <p class="sub">Apps, backend, design and web. I handle the whole project, not just one part of it.</p>
-      <div class="skill-groups">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Skills</span>
+          <h2 id="skills-title">What I build with</h2>
+        </div>
+        <p class="sub">Apps, backend, design and web. I handle the whole project, not just one part of it.</p>
+      </div>
+      <div class="skill-groups reveal">
         <div class="skill-group">
-          <h3>Mobile</h3>
-          <ul class="chips">
-            <li>Flutter</li>
-            <li>React Native</li>
-            <li>Expo</li>
-            <li>TypeScript</li>
-            <li>Android and iOS</li>
-          </ul>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>Mobile</h3>
+          <ul><li>Flutter</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Android and iOS</li></ul>
         </div>
         <div class="skill-group">
-          <h3>Backend</h3>
-          <ul class="chips">
-            <li>Backend development</li>
-            <li>Firebase</li>
-            <li>Supabase</li>
-            <li>NestJS</li>
-            <li>PostgreSQL</li>
-          </ul>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>Backend</h3>
+          <ul><li>Backend development</li><li>Firebase</li><li>Supabase</li><li>NestJS</li><li>PostgreSQL</li></ul>
         </div>
         <div class="skill-group">
-          <h3>Web</h3>
-          <ul class="chips">
-            <li>Web development</li>
-            <li>Next.js</li>
-            <li>React</li>
-          </ul>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M2.5 9h19M6 6.5h.01M8.5 6.5h.01"/></svg>Web</h3>
+          <ul><li>Web development</li><li>Next.js</li><li>React</li></ul>
         </div>
         <div class="skill-group">
-          <h3>Design</h3>
-          <ul class="chips">
-            <li>UI and UX design</li>
-          </ul>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Design</h3>
+          <ul><li>UI and UX design</li></ul>
         </div>
       </div>
-      <p class="note">I also integrate push notifications, in-app purchases, HealthKit and Android Health Connect when a project needs them.</p>
-      <h3 class="mini">Services</h3>
+      <p class="note reveal">I also integrate push notifications, in-app purchases, HealthKit and Android Health Connect when a project needs them.</p>
+
+      <h3 class="mini reveal">Services</h3>
       <ul class="services">
-        <li>Mobile apps</li>
-        <li>Web apps and SaaS</li>
-        <li>Backend integration</li>
-        <li>UI/UX design</li>
+        <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>Mobile apps</li>
+        <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M2.5 9h19"/></svg>Web apps and SaaS</li>
+        <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7 4 12l5 5M15 7l5 5-5 5"/></svg>Backend integration</li>
+        <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>UI/UX design</li>
       </ul>
     </div>
   </section>
 
-  <section id="process">
+  <section id="process" aria-labelledby="process-title">
     <div class="wrap">
-      <h2>How we work together</h2>
-      <p class="sub">We agree the scope, budget and timeline before any work starts.</p>
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Process</span>
+          <h2 id="process-title">How we work together</h2>
+        </div>
+        <p class="sub">We agree the scope, budget and timeline before any work starts.</p>
+      </div>
       <ol class="steps">
-        <li>
+        <li class="reveal">
           <h3>You send your idea and deadline</h3>
           <p>Tell me what you want built, your budget and when you need it.</p>
         </li>
-        <li>
+        <li class="reveal">
           <h3>I send a plan and a quote</h3>
           <p>You get a clear scope, a timeline and a price before any work begins.</p>
         </li>
-        <li>
+        <li class="reveal">
           <h3>I deliver it fast</h3>
           <p>I build, share progress along the way and hand over the finished project.</p>
         </li>
       </ol>
     </div>
   </section>
-</main>
 
-<section class="final" id="contact">
-  <div class="wrap">
-    <div>
-      <h2>Have an app in mind?</h2>
-      <p>Send me your idea, budget and timeline, and I will reply with a plan and a quote.</p>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2 id="contact-title">Have an app in mind?</h2>
+          <p>Send me your idea, budget and timeline, and I will reply with a plan and a quote.</p>
+        </div>
+        <div class="reach">
+          <a href="mailto:osamastar786@gmail.com">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <span class="txt"><small>Email</small><b>osamastar786@gmail.com</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://wa.me/923134244665" target="_blank" rel="noopener">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/></svg></span>
+            <span class="txt"><small>WhatsApp</small><b>+92 313 4244665</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://www.fiverr.com/osama3" target="_blank" rel="noopener">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/></svg></span>
+            <span class="txt"><small>Fiverr</small><b>Hire me on Fiverr</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://www.upwork.com/freelancers/~01e9617c4bccc3cb2b" target="_blank" rel="noopener">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/></svg></span>
+            <span class="txt"><small>Upwork</small><b>Hire me on Upwork</b></span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
     </div>
-    <div class="reach">
-      <a class="btn" href="mailto:osamastar786@gmail.com">Email osamastar786@gmail.com</a>
-      <a class="btn sun" href="https://wa.me/923134244665" target="_blank" rel="noopener">WhatsApp +92 313 4244665</a>
-      <a class="btn ghost" href="https://www.fiverr.com/osama3" target="_blank" rel="noopener">Hire me on Fiverr</a>
-      <a class="btn ghost" href="https://www.upwork.com/freelancers/~01e9617c4bccc3cb2b" target="_blank" rel="noopener">Hire me on Upwork</a>
-    </div>
-  </div>
-</section>
+  </section>
+</main>
 
 <footer>
   <div class="wrap">
     <span>Osama Talat, app developer.</span>
     <span>Based in Pakistan, working with Tecshield.</span>
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
 
 <div class="lb" id="profile-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="profile-title">
   <figure>
-    <img src="assets/osama-profile.jpg" width="380" height="380" alt="Osama Talat">
+    <img src="assets/osama-profile.jpg" width="360" height="360" alt="Osama Talat" loading="lazy">
     <button class="x" type="button" id="close-profile" aria-label="Close profile photo">×</button>
     <figcaption>
       <b id="profile-title">Osama Talat</b>
@@ -418,44 +707,80 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <script>
 (function () {
-  document.documentElement.classList.add("js");
-
+  var root = document.documentElement;
   var toggle = document.getElementById("nav-toggle");
   var nav = document.getElementById("site-nav");
+  var header = document.getElementById("header");
   var bar = document.getElementById("bar");
+  var themeBtn = document.getElementById("theme-toggle");
   var openBtn = document.getElementById("open-profile");
   var closeBtn = document.getElementById("close-profile");
   var dialog = document.getElementById("profile-dialog");
   var lastFocus = null;
 
+  /* Theme */
+  function currentTheme() { return root.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
+  function syncThemeBtn() {
+    if (!themeBtn) return;
+    var dark = currentTheme() === "dark";
+    themeBtn.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+    themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
+  }
+  if (themeBtn) {
+    themeBtn.hidden = false;
+    syncThemeBtn();
+    themeBtn.addEventListener("click", function () {
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+  }
+
+  /* Mobile menu */
   function setMenu(open) {
     if (!toggle || !nav) return;
     nav.classList.toggle("open", open);
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
     toggle.textContent = open ? "Close" : "Menu";
   }
+  if (toggle) toggle.addEventListener("click", function () { setMenu(toggle.getAttribute("aria-expanded") !== "true"); });
+  if (nav) nav.addEventListener("click", function (e) { if (e.target.tagName === "A") setMenu(false); });
 
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      setMenu(toggle.getAttribute("aria-expanded") !== "true");
+  /* Scroll progress + header border */
+  var ticking = false;
+  function onScroll() {
+    var max = root.scrollHeight - window.innerHeight;
+    var y = window.scrollY || window.pageYOffset;
+    if (bar) bar.style.width = (max > 0 ? (y / max) * 100 : 0) + "%";
+    if (header) header.classList.toggle("scrolled", y > 8);
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  window.addEventListener("resize", onScroll);
+  onScroll();
+
+  /* Reveal: transform-only, content stays visible without JS or in screenshots */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce && "IntersectionObserver" in window) {
+    var items = document.querySelectorAll(".reveal");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add("in"); io.unobserve(entry.target); }
+      });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.05 });
+    var vh = window.innerHeight;
+    Array.prototype.forEach.call(items, function (el) {
+      if (el.getBoundingClientRect().top < vh) el.classList.add("in");
+      else io.observe(el);
+    });
+    root.classList.add("motion");
+    window.addEventListener("beforeprint", function () {
+      Array.prototype.forEach.call(items, function (el) { el.classList.add("in"); });
     });
   }
-  if (nav) {
-    nav.addEventListener("click", function (event) {
-      if (event.target.tagName === "A") setMenu(false);
-    });
-  }
 
-  function updateBar() {
-    if (!bar) return;
-    var max = document.documentElement.scrollHeight - window.innerHeight;
-    var pct = max > 0 ? (window.scrollY / max) * 100 : 0;
-    bar.style.width = pct + "%";
-  }
-  window.addEventListener("scroll", updateBar, { passive: true });
-  window.addEventListener("resize", updateBar);
-  updateBar();
-
+  /* Profile dialog */
   function openDialog() {
     if (!dialog) return;
     lastFocus = document.activeElement;
@@ -471,42 +796,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     document.body.style.overflow = "";
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
-
-  if (openBtn) {
-    openBtn.addEventListener("click", function (event) {
-      event.preventDefault();
-      openDialog();
-    });
-  }
+  if (openBtn) openBtn.addEventListener("click", function (e) { e.preventDefault(); openDialog(); });
   if (closeBtn) closeBtn.addEventListener("click", closeDialog);
-  if (dialog) {
-    dialog.addEventListener("click", function (event) {
-      if (event.target === dialog) closeDialog();
-    });
-  }
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape") {
-      closeDialog();
-      setMenu(false);
-    }
-    if (event.key === "Tab" && dialog && !dialog.hidden) {
-      var focusable = dialog.querySelectorAll("button");
-      if (!focusable.length) return;
-      var first = focusable[0];
-      var last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
-    }
+  if (dialog) dialog.addEventListener("click", function (e) { if (e.target === dialog) closeDialog(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { closeDialog(); setMenu(false); }
+    if (e.key === "Tab" && dialog && !dialog.hidden) { e.preventDefault(); closeBtn.focus(); }
   });
-
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    document.documentElement.style.scrollBehavior = "auto";
-  }
 })();
 </script>
 </body>
