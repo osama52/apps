@@ -239,17 +239,47 @@ html.fine .tags li:hover{transform:translateY(-2px);border-color:var(--line-2);c
 .feature .btn{margin-top:28px;align-self:flex-start}
 .play{width:15px;height:15px}
 
-/* TV + split-flap */
+/* TV frame */
 .tv{position:relative;width:min(100%,440px);z-index:1}
 .tv-frame{aspect-ratio:16/9.4;background:var(--device);border-radius:14px;padding:9px;box-shadow:var(--shadow-lg),inset 0 0 0 1.5px #2b2d33}
 .tv-screen{container-type:inline-size;height:100%;border-radius:6px;background:radial-gradient(ellipse at 50% 30%,#26272d,#0a0a0c 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#f1f1f3;text-align:center;padding:12px}
-.flapboard{display:flex;gap:1.1cqw;justify-content:center;perspective:400px}
-.flap{position:relative;width:8.6cqw;aspect-ratio:.74;border-radius:1cqw;background:linear-gradient(#232327 0 49.4%,#0b0b0d 49.4% 50.6%,#1b1b1f 50.6%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 2px 6px rgba(0,0,0,.6);display:grid;place-items:center;overflow:hidden}
-.flap span{font-family:var(--sans);font-weight:700;font-size:6.4cqw;line-height:1;color:#f4f4f6;display:block;transform-origin:50% 50%}
-.flap::before,.flap::after{content:"";position:absolute;top:50%;width:.7cqw;height:2.4cqw;margin-top:-1.2cqw;background:#3a3a40;border-radius:1px}
-.flap::before{left:0}.flap::after{right:0}
-.tv-label{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
-.tv-label img{width:20px;height:20px;border-radius:5px}
+/* Showcase video (reusable: TV and phone frames) */
+.media-screen{position:relative;padding:0;overflow:hidden;background:#0a0a0c;display:block}
+.media-screen .video-open,.media-screen video,.media-screen .video-poster{position:absolute;inset:0;width:100%;height:100%}
+.media-screen .video-poster,.media-screen video{object-fit:cover;display:block}
+.media-screen video{opacity:0;transition:opacity .5s ease}
+.media-screen.playing video{opacity:1}
+.video-open{display:block;cursor:zoom-in;color:#fff;border-radius:inherit}
+.video-open:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.video-play{position:absolute;left:50%;top:50%;z-index:2;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.92);color:#111114;box-shadow:0 10px 30px -8px rgba(0,0,0,.6);transition:transform .3s var(--ease),opacity .3s}
+.video-play svg{width:22px;height:22px;margin-left:3px}
+.video-open:hover .video-play{transform:scale(1.08)}
+.media-screen.playing .video-play{opacity:0;transform:scale(.8)}
+.video-hint{position:absolute;left:10px;bottom:10px;z-index:2;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;color:#fff;background:rgba(10,10,12,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .3s var(--ease)}
+.video-hint svg{width:13px;height:13px}
+.media-screen.playing .video-open:hover .video-hint,.media-screen.playing .video-open:focus-visible .video-hint{opacity:1;transform:none}
+.video-sound{position:absolute;right:10px;bottom:10px;z-index:3;width:34px;height:34px;border-radius:50%;border:0;display:grid;place-items:center;color:#fff;background:rgba(10,10,12,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);cursor:pointer;transition:background-color .2s,transform .2s}
+.video-sound:hover{background:rgba(10,10,12,.85);transform:scale(1.06)}
+.video-sound:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.video-sound svg{width:16px;height:16px}
+.video-sound .on{display:none}
+.video-sound[aria-pressed="true"] .on{display:block}
+.video-sound[aria-pressed="true"] .off{display:none}
+.phone .media-screen{border-radius:38px}
+
+/* Video lightbox */
+.vlb{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:20px;background:rgba(8,8,10,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transition:opacity .25s}
+.vlb.in{opacity:1}
+.vlb-panel{width:min(100%,1100px);background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:10px;box-shadow:var(--shadow-lg);transform:translateY(12px) scale(.98);transition:transform .3s var(--ease)}
+.vlb.in .vlb-panel{transform:none}
+.vlb-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 6px 10px 10px}
+.vlb-head b{font-size:16px;font-weight:600;letter-spacing:-.01em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vlb-x{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface-2);color:var(--text);font-size:22px;line-height:1;cursor:pointer}
+.vlb-x:hover{border-color:var(--line-2)}
+.vlb video{display:block;width:100%;max-height:calc(100vh - 120px);aspect-ratio:16/9;background:#000;border-radius:14px}
+.vlb.portrait .vlb-panel{width:auto;max-width:100%}
+.vlb.portrait video{width:auto;height:min(80vh,760px);max-width:100%;aspect-ratio:9/16;margin:0 auto}
+
 .tv-stand{width:34%;height:16px;margin:0 auto;background:linear-gradient(var(--line-2),transparent);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);opacity:.9}
 
 .app-screen{background:radial-gradient(ellipse at 50% 34%,#0f3b2c 0%,#07140f 62%,#040807 100%);color:#e9f5ef;align-items:center;justify-content:center;text-align:center;padding:40px 18px;gap:12px}
@@ -627,13 +657,21 @@ footer a:hover{color:var(--text)}
       <div class="features">
         <article class="feature reveal spot">
           <div class="feature-media" data-tilt-area data-anim>
-            <div class="tv" data-tilt role="img" aria-label="TV frame with a split-flap style display spelling SplitFlap, illustrating the SplitFlap Android TV app">
+            <!--
+              Reusable showcase video. Put data-video, data-poster and data-video-title on a
+              ".media-screen" inside any device frame (TV: ".tv-screen", phone: ".screen").
+              Add data-video-orientation="portrait" for portrait phone videos so the lightbox
+              uses a tall player. The poster <img> and the link are the no-JS fallback; JS adds the
+              lazy-loaded muted inline <video>, the sound button and the lightbox. See README.md.
+            -->
+            <div class="tv" data-tilt>
               <div class="tv-frame">
-                <div class="tv-screen" aria-hidden="true">
-                  <div class="flapboard" id="flap" data-words="SPLITFLAP|ANIMATED|TEXT|IMAGES|FOR TV">
-                    <span class="flap"><span>S</span></span><span class="flap"><span>P</span></span><span class="flap"><span>L</span></span><span class="flap"><span>I</span></span><span class="flap"><span>T</span></span><span class="flap"><span>F</span></span><span class="flap"><span>L</span></span><span class="flap"><span>A</span></span><span class="flap"><span>P</span></span>
-                  </div>
-                  <span class="tv-label"><img src="assets/splitflap.webp" width="20" height="20" alt="">Android TV</span>
+                <div class="tv-screen media-screen" data-video="assets/videos/splitflap-showcase.mp4" data-poster="assets/videos/splitflap-poster.jpg" data-video-title="SplitFlap showcase">
+                  <a class="video-open" href="assets/videos/splitflap-showcase.mp4" aria-label="Play the SplitFlap showcase video with sound">
+                    <img class="video-poster" src="assets/videos/splitflap-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                    <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
+                    <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
+                  </a>
                 </div>
               </div>
               <div class="tv-stand"></div>
@@ -913,6 +951,16 @@ footer a:hover{color:var(--text)}
   </figure>
 </div>
 
+<div class="vlb" id="video-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="video-title">
+  <div class="vlb-panel">
+    <div class="vlb-head">
+      <b id="video-title">Showcase video</b>
+      <button class="vlb-x" type="button" id="close-video" aria-label="Close video">×</button>
+    </div>
+    <video controls playsinline preload="none"></video>
+  </div>
+</div>
+
 <script>
 (function () {
   var root = document.documentElement;
@@ -1093,31 +1141,107 @@ footer a:hover{color:var(--text)}
     }
   }
 
-  /* SplitFlap board */
-  var board = $("#flap");
-  if (board && !reduce) {
-    var tiles = $$(".flap", board), words = board.getAttribute("data-words").split("|"), w = 0;
-    var CH = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-    var pad = function (word) {
-      var n = tiles.length, l = Math.floor((n - word.length) / 2);
-      return (new Array(l + 1).join(" ") + word + new Array(n + 1).join(" ")).slice(0, n);
-    };
-    tiles.forEach(function (t) { t.setAttribute("data-c", t.textContent); });
-    var flipTo = function (tile, ch) {
-      if (tile.getAttribute("data-c") === ch) return;
-      tile.setAttribute("data-c", ch);
-      var span = tile.firstElementChild, steps = 2 + Math.floor(Math.random() * 4), k = 0;
-      (function next() {
-        var c = k < steps ? CH.charAt(Math.floor(Math.random() * CH.length)) : ch;
-        span.textContent = c === " " ? " " : c;
-        if (span.animate) span.animate([{ transform: "rotateX(0deg)" }, { transform: "rotateX(-80deg)", offset: 0.5 }, { transform: "rotateX(0deg)" }], { duration: 110, easing: "ease-in-out" });
-        if (k++ < steps) setTimeout(next, 75);
-      })();
-    };
-    runWhileVisible(board, 2800, function () {
-      w = (w + 1) % words.length;
-      var s = pad(words[w]);
-      tiles.forEach(function (t, i) { setTimeout(function () { flipTo(t, s.charAt(i)); }, i * 45); });
+  /* Showcase videos: lazy inline muted loop + accessible lightbox with sound */
+  var vDialog = $("#video-dialog"), vClose = $("#close-video"), vPlayer = vDialog ? $("video", vDialog) : null;
+  var vTitle = $("#video-title"), vLastFocus = null;
+  var SOUND_ICONS = '<svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>' +
+    '<svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
+
+  function setupVideo(box) {
+    var src = box.getAttribute("data-video"), poster = box.getAttribute("data-poster");
+    var title = box.getAttribute("data-video-title") || "Showcase video";
+    var link = $(".video-open", box), video = null, sound = null, inView = false;
+
+    function play() { if (video && inView && !document.hidden && !(vDialog && !vDialog.hidden)) { var p = video.play(); if (p && p.catch) p.catch(function () {}); } }
+    function pause() { if (video) video.pause(); }
+    function build() {
+      if (video) return;
+      video = document.createElement("video");
+      video.muted = true; video.defaultMuted = true;
+      video.loop = true; video.playsInline = true;
+      video.setAttribute("muted", ""); video.setAttribute("playsinline", ""); video.setAttribute("loop", "");
+      video.setAttribute("aria-hidden", "true"); video.setAttribute("tabindex", "-1");
+      video.preload = "auto";
+      if (poster) video.poster = poster;
+      video.addEventListener("playing", function () { box.classList.add("playing"); });
+      video.src = src;
+      var posterImg = $(".video-poster", link);
+      link.insertBefore(video, posterImg ? posterImg.nextSibling : link.firstChild);
+      sound = document.createElement("button");
+      sound.type = "button"; sound.className = "video-sound";
+      sound.setAttribute("aria-pressed", "false");
+      sound.setAttribute("aria-label", "Unmute " + title);
+      sound.innerHTML = SOUND_ICONS;
+      sound.addEventListener("click", function () {
+        video.muted = !video.muted;
+        sound.setAttribute("aria-pressed", video.muted ? "false" : "true");
+        sound.setAttribute("aria-label", (video.muted ? "Unmute " : "Mute ") + title);
+        play();
+      });
+      box.appendChild(sound);
+      play();
+    }
+
+    if (link) link.addEventListener("click", function (e) {
+      if (!vDialog) return;
+      e.preventDefault();
+      openVideo(src, poster, title, box.getAttribute("data-video-orientation") === "portrait", video);
+    });
+
+    box._pause = pause; box._play = play;
+    if (reduce || !hasIO) return;            /* poster + play button only; lightbox still works */
+    var loader = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { build(); loader.disconnect(); }
+    }, { rootMargin: "300px 0px" });
+    loader.observe(box);
+    var viewer = new IntersectionObserver(function (es) {
+      inView = es[0].isIntersecting;
+      if (inView) play(); else pause();
+    }, { threshold: 0.2 });
+    viewer.observe(box);
+    document.addEventListener("visibilitychange", function () { if (document.hidden) pause(); else play(); });
+  }
+  var videoBoxes = $$("[data-video]");
+  videoBoxes.forEach(setupVideo);
+
+  function openVideo(src, poster, title, portrait, inline) {
+    vLastFocus = document.activeElement;
+    videoBoxes.forEach(function (b) { if (b._pause) b._pause(); });
+    vTitle.textContent = title;
+    vDialog.classList.toggle("portrait", !!portrait);
+    vPlayer.poster = poster || "";
+    vPlayer.muted = false;
+    vPlayer.src = src;
+    var startAt = inline && inline.currentTime ? inline.currentTime : 0;
+    if (startAt) vPlayer.addEventListener("loadedmetadata", function once() { vPlayer.removeEventListener("loadedmetadata", once); try { vPlayer.currentTime = startAt; } catch (e) {} });
+    vDialog.hidden = false;
+    document.body.style.overflow = "hidden";
+    requestAnimationFrame(function () { vDialog.classList.add("in"); });
+    vClose.focus();
+    var p = vPlayer.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function closeVideo() {
+    if (!vDialog || vDialog.hidden) return;
+    vPlayer.pause();
+    vPlayer.removeAttribute("src");
+    vPlayer.load();
+    vDialog.classList.remove("in");
+    vDialog.hidden = true;
+    document.body.style.overflow = "";
+    videoBoxes.forEach(function (b) { if (b._play) b._play(); });
+    if (vLastFocus && vLastFocus.focus) vLastFocus.focus();
+  }
+  if (vDialog) {
+    vClose.addEventListener("click", closeVideo);
+    vDialog.addEventListener("click", function (e) { if (e.target === vDialog) closeVideo(); });
+    document.addEventListener("keydown", function (e) {
+      if (vDialog.hidden) return;
+      if (e.key === "Escape") { e.preventDefault(); closeVideo(); }
+      if (e.key === "Tab") {
+        var f = [vClose, vPlayer], i = f.indexOf(document.activeElement);
+        e.preventDefault();
+        f[(i + (e.shiftKey ? f.length - 1 : 1) + f.length) % f.length].focus();
+      }
     });
   }
 
