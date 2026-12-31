@@ -19,13 +19,32 @@ Status key:
   - None of the frames show invented UI screenshots.
 - **[Done] Featured case-study cards** for SplitFlap and SPiR Health, with a "Live on Google Play" badge, tech-stack tags and store buttons.
 - **[Done] Tech stack badges.** Each app shows its stack as mono-font tags, and a "Built with" strip sits under the hero.
-- **[Done] Process section.** Three numbered steps.
+- **[Done] Process section.** Six steps: idea and quote, design, mobile/web/backend development, testing builds, store publishing, and post-launch support.
 - **[Done] Contact panel.** Email, WhatsApp, Fiverr and Upwork, each shown as a large tap target.
 - **[Done] SEO basics.** Canonical URL, Open Graph and Twitter tags (using the profile photo), `theme-color`, and `Person` JSON-LD structured data.
 - **[Done] Accessibility.**
   - Skip link, `aria-label` on device mockups, a focus-trapped profile dialog, visible focus rings, and colour contrast tuned for AA.
+- **[Done] Full-stack positioning.**
+  - Osama is presented as an independent full-stack app developer.
+  - Services cover mobile apps, full backend, web apps and admin panels, the App Launch Package (Google Play and Apple App Store), and UI/UX design.
+  - A grouped tech stack section is included.
+- **[Done] App Launch Package.**
+  - A full-cycle service card that replaces the separate store publishing card.
+  - Covers backend and web hosting setup; privacy policy, support and terms pages; store screenshots and description; production builds; submission and release on Google Play and the App Store; and review fixes and updates.
+  - The process "Launch" step links to it.
+  - No prices are listed.
+- **[Later] Launch Package detail page.** A short checklist page, or a downloadable PDF, showing what the client provides (accounts, branding) and what is delivered. Keep the paths relative.
+- **[Done] App-related animations and interactions.**
+  - **Hero phone:** cycles real app screens (icon, name and existing feature text), with a notification-style card kept in sync.
+  - **SplitFlap:** a split-flap text board inside the TV frame.
+  - **Devices:** floating and tilting phone and TV frames.
+  - **Counters and tech:** animated stat counters, a "Built with" tech marquee, and staggered tech badges.
+  - **Pointer effects (mouse only):** card spotlight, magnetic buttons and tilt.
+  - **Toasts:** shown for the theme switch and for copying the email address.
+  - **Navigation:** the nav link for the current section is highlighted.
+  - **Performance:** offscreen animations and timers pause.
 - **[Done] Motion.**
-  - Reveal animations move elements only (no fade), so content is never hidden without JS, in screenshots or in print.
+  - Reveal animations move elements only (no fade). Counters and cycling screens only start with JavaScript; the static HTML shows the final numbers and the home screen, so content is never hidden without JS, in screenshots or in print.
   - Everything is disabled under `prefers-reduced-motion`.
 - **[Done] Responsive from 320px.** No horizontal overflow, a collapsible mobile menu, and all asset paths are relative so the site works under the `/apps/` subpath.
 
@@ -45,6 +64,7 @@ Status key:
   8. Store links
 - Use only real screenshots supplied by Osama or the client, and get client permission for any non-public details.
 - Add "Previous / Next app" navigation at the bottom.
+- Include case studies of FIELDiVO's Next.js web dashboard and admin, and ROFT's admin panel, to back up the web and admin service.
 
 ## Showcase video embeds — [Next]
 
@@ -91,6 +111,8 @@ Showcase videos are being recorded per app.
 - **Important:** at a root domain, the `/apps/` subpath goes away. Relative paths keep working, but update the canonical and Open Graph URLs.
 
 ## Other ideas
+
+- **[Next] App Store presence.** Once an app built by Osama is live on the Apple App Store, add its real link. This backs up the publishing service.
 
 - **[Next] Real testimonials.** Add them only once actual client quotes and permission are available. Fiverr and Upwork reviews can be quoted with attribution.
 - **[Next] App Store links.** Add them if or when the iOS versions are public.
