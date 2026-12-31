@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osama Talat | Mobile App Developer</title>
+<meta name="description" content="Osama Talat is a senior freelance mobile app developer and team lead based in Pakistan, working with Tecshield. He builds apps in React Native, Expo and Flutter, with backend, design and web work.">
+<link rel="icon" href="assets/osama-avatar.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#120f2e; --deep:#0c0a22; --panel:#1c1747; --panel2:#241e5a; --line:#352d78; --text:#f3f1ff; --soft:#b6b0dc;
+  --violet:#7b5cff; --sun:#ffc533; --mint:#3ee6a8; --pink:#ff5c8a;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif; --body:'Figtree','Segoe UI',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1200px 700px at 80% -10%,#2b2170 0%,transparent 60%),radial-gradient(900px 600px at -10% 30%,#1f1a5c 0%,transparent 60%),var(--night);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:16px;top:-48px;z-index:80;background:var(--sun);color:#221a00;font-weight:700;padding:10px 14px;border-radius:10px;text-decoration:none}
+.skip:focus{top:12px}
+
+.site-header{position:sticky;top:0;z-index:50;background:rgba(12,10,34,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:14px 22px;min-height:66px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px}
+.avatar-btn{border:0;padding:0;background:none;cursor:pointer;border-radius:50%;line-height:0;display:inline-flex;text-decoration:none}
+.avatar-btn .me{width:38px;height:38px;border-radius:50%;object-fit:cover;padding:2px;background:conic-gradient(from 200deg,var(--violet),var(--pink),var(--sun),var(--mint),var(--violet));box-shadow:0 0 16px rgba(123,92,255,.55);cursor:zoom-in}
+.logo{font-family:var(--display);font-weight:800;font-size:23px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.nav-toggle{display:none;margin-left:auto;font:inherit;font-weight:700;font-size:15px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
+nav{display:flex;gap:22px;margin-left:auto;font-weight:600;color:var(--soft);font-size:15px;flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{color:var(--text)}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:transparent}
+.progress b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sun),var(--pink));box-shadow:0 0 12px var(--sun)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--violet);color:#fff;font-weight:700;padding:13px 22px;border-radius:14px;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:var(--body);box-shadow:0 5px 0 #4a31c9;transition:transform .12s,box-shadow .12s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #4a31c9}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #4a31c9}
+.btn.sun{background:var(--sun);color:#221a00;box-shadow:0 5px 0 #b98a0b}
+.btn.sun:hover{box-shadow:0 7px 0 #b98a0b}.btn.sun:active{box-shadow:0 1px 0 #b98a0b}
+.btn.ghost{background:transparent;border:2px solid var(--line);box-shadow:none;color:var(--text)}
+.btn.ghost:hover{border-color:var(--soft);box-shadow:none}
+.site-header .btn{padding:10px 18px;font-size:15px}
+
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:44px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--mint);font-size:15px;margin-bottom:16px}
+.tag::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(42px,6vw,78px);line-height:.97;letter-spacing:-.025em;text-wrap:balance}
+.lead{color:var(--soft);margin:22px 0 28px;max-width:52ch;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));justify-content:start;gap:10px 12px;margin-top:30px;max-width:520px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:0}
+.stat b{display:block;font-family:var(--display);font-size:28px;line-height:1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--soft)}
+.stat.live b{color:var(--mint)}
+
+.showcase{position:relative;border-radius:30px;background:linear-gradient(160deg,#2a2178,#151140);border:2px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8),inset 0 0 60px rgba(123,92,255,.25);overflow:hidden;min-height:420px;padding:32px;display:flex;align-items:center;justify-content:center}
+.icon-stage{list-style:none;padding:0;margin:0;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:16px 12px}
+.icon-card{background:rgba(12,10,34,.42);border:1px solid var(--line);border-radius:22px;padding:16px 10px 14px;text-align:center;transform:translateY(var(--lift,0)) rotate(var(--tilt,0deg));transition:transform .2s ease,border-color .2s}
+.icon-card:nth-child(1){--lift:8px;--tilt:-3deg}
+.icon-card:nth-child(2){--lift:-6px;--tilt:2deg}
+.icon-card:nth-child(3){--lift:10px;--tilt:-1deg}
+.icon-card:nth-child(4){--lift:-4px;--tilt:3deg}
+.icon-card:nth-child(5){--lift:6px;--tilt:-2deg}
+.icon-card:nth-child(6){--lift:-8px;--tilt:2deg}
+.icon-card:hover{transform:translateY(-4px) rotate(0deg);border-color:var(--sun)}
+.icon-card img{width:72px;height:72px;border-radius:18px;display:block;margin:0 auto 10px;box-shadow:0 10px 22px -10px rgba(0,0,0,.7)}
+.icon-card span{display:block;font-family:var(--display);font-weight:800;font-size:15px;line-height:1.15}
+
+section{padding:70px 0 20px}
+section[id],.final[id]{scroll-margin-top:92px}
+.kicker{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.kicker small{font-weight:700;color:var(--sun);font-size:15px}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+#about h2{margin-bottom:24px}
+.sub{color:var(--soft);max-width:60ch;margin:8px 0 30px}
+
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.app{position:relative;border-radius:28px;padding:28px;display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,var(--violet),#4a2fd6);overflow:hidden}
+.app.b{background:linear-gradient(135deg,#ff5c8a,#b8336a)}
+.app img{width:116px;height:116px;border-radius:28px;flex:none;border:4px solid rgba(255,255,255,.9);box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.app h3{font-family:var(--display);font-size:30px;line-height:1.05;margin-bottom:4px}
+.app p{opacity:.92}
+.app .store{background:#fff}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.stack span{font-size:12px;font-weight:700;background:rgba(12,10,34,.28);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 9px}
+.store{display:inline-flex;align-items:center;gap:7px;margin-top:8px;font-weight:700;font-size:14px;color:#05261a;background:var(--mint);padding:7px 12px;border-radius:10px;text-decoration:none;align-self:flex-start;white-space:nowrap}
+.store::before{content:"";width:0;height:0;border-left:8px solid #05261a;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.store:hover{filter:brightness(1.08)}
+
+.app-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
+.app-card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:20px;display:flex;gap:16px;align-items:flex-start;transition:transform .15s,border-color .15s}
+.app-card:hover{transform:translateY(-3px);border-color:var(--violet)}
+.app-card img{width:72px;height:72px;border-radius:18px;flex:none;box-shadow:0 10px 22px -10px rgba(0,0,0,.7)}
+.app-card h3{font-family:var(--display);font-size:22px;line-height:1.15}
+.app-card p{color:var(--soft);font-size:15px;margin-top:4px}
+.app-card .stack span{background:var(--panel2);border-color:var(--line);color:var(--soft)}
+h3.mini{font-family:var(--display);font-size:22px;margin-top:40px}
+
+.about{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:28px}
+.about img{width:180px;height:180px;border-radius:50%;object-fit:cover;padding:5px;background:conic-gradient(from 200deg,var(--violet),var(--pink),var(--sun),var(--mint),var(--violet));box-shadow:0 0 24px rgba(123,92,255,.45)}
+.about p{color:var(--soft);max-width:58ch}
+
+.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.skill-group{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:20px}
+.skill-group h3{font-family:var(--display);font-size:22px;margin-bottom:12px}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--panel2);border:2px solid var(--line);border-radius:14px;padding:8px 28px 8px 12px;font-weight:700;position:relative}
+.chips li::after{content:"";position:absolute;right:8px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:2px;background:var(--c,var(--violet));box-shadow:0 0 8px var(--c,var(--violet))}
+.chips li:nth-child(3n+2){--c:var(--sun)}.chips li:nth-child(3n){--c:var(--mint)}
+.note{color:var(--soft);margin-top:18px;max-width:70ch}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.services li{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;font-weight:700}
+
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:34px;border-top:3px dashed var(--line)}
+.steps li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--sun);color:#221a00;font-family:var(--display);font-weight:800;font-size:22px;margin-bottom:14px;box-shadow:0 4px 0 #b98a0b}
+.steps h3{font-family:var(--display);font-size:21px;line-height:1.1;margin-bottom:6px}
+.steps p{color:var(--soft);font-size:16px}
+
+.final{margin:80px 0 0;background:linear-gradient(135deg,#2a2178,#120f2e);border-top:1px solid var(--line)}
+.final .wrap{padding-top:70px;padding-bottom:70px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.final h2{font-size:clamp(36px,5vw,60px)}
+.final p{color:var(--soft);max-width:48ch;margin-top:10px}
+.reach{display:grid;gap:12px}
+.reach .btn{width:100%}
+
+.lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(8,6,24,.78);backdrop-filter:blur(8px);opacity:0;transition:opacity .25s}
+.lb[hidden]{display:none}.lb.in{opacity:1}
+.lb figure{position:relative;text-align:center;transform:scale(.6) rotate(-6deg);transition:transform .35s cubic-bezier(.2,1.4,.4,1)}
+.lb.in figure{transform:none}
+.lb img{width:min(78vw,380px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;padding:6px;background:conic-gradient(from 200deg,var(--violet),var(--pink),var(--sun),var(--mint),var(--violet));box-shadow:0 0 60px rgba(123,92,255,.6)}
+.lb figcaption{margin-top:16px}.lb figcaption b{display:block;font-family:var(--display);font-size:30px}.lb figcaption span{color:var(--soft)}
+.lb .x{position:absolute;top:-6px;right:-6px;width:44px;height:44px;border-radius:50%;border:0;background:var(--sun);color:#221a00;font-size:26px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #b98a0b}
+footer{background:var(--deep);color:#8f89b8;padding:22px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:980px){
+  .apps{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .hero .wrap,.final .wrap,.about{grid-template-columns:1fr}
+  .about{justify-items:center;text-align:center}
+  .about p{margin-left:auto;margin-right:auto}
+  .steps,.skill-groups,.app-list{grid-template-columns:1fr}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .steps::before{display:none}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}
+  .site-header .btn{margin-left:0}
+  html.js .nav-toggle{display:inline-flex}
+  html.js nav{display:none;width:100%;flex-direction:column;gap:10px;margin:0;padding:8px 0 4px}
+  html.js nav.open{display:flex}
+  html.js .site-header .btn{margin-left:auto}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .app{flex-direction:column;align-items:flex-start}
+  html.js .site-header .wrap{gap:10px 12px}
+  .nav-toggle{padding:8px 12px}
+  .icon-stage{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .stat{padding:8px 8px}
+  .stat b{font-size:22px}
+  .stat span{font-size:11px;line-height:1.3}
+  .app-card{flex-direction:column}
+  .services{grid-template-columns:1fr}
+}
+@media (max-width:360px){
+  h1{font-size:38px}
+  .icon-card img{width:62px;height:62px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+  .icon-card,.app-card,.btn,.lb figure{transform:none!important}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <a class="avatar-btn" href="assets/osama-profile.jpg" id="open-profile" aria-haspopup="dialog" aria-controls="profile-dialog" aria-label="View profile photo">
+        <img class="me" src="assets/osama-avatar.jpg" width="38" height="38" alt="">
+      </a>
+      <a class="logo" href="#top">Osama</a>
+    </div>
+    <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Primary">
+      <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Hire me</a>
+  </div>
+  <div class="progress" aria-hidden="true"><b id="bar"></b></div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="tag">Available for new projects</p>
+        <h1>I build apps that ship fast.</h1>
+        <p class="lead">Senior app developer and team lead. I build mobile apps in React Native, Expo and Flutter, along with the backend, design and web work behind them. I deliver fast by pairing AI tools with hands-on, human collaboration.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Start a project</a>
+          <a class="btn ghost" href="#apps">See my apps</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>apps featured</span></div>
+          <div class="stat live"><b>2</b><span>live on Google Play</span></div>
+          <div class="stat"><b>2</b><span>on web and mobile</span></div>
+        </div>
+      </div>
+      <aside class="showcase" aria-label="Selected apps">
+        <ul class="icon-stage">
+          <li class="icon-card"><img src="assets/splitflap.webp" width="72" height="72" alt="SplitFlap app icon"><span>SplitFlap</span></li>
+          <li class="icon-card"><img src="assets/spir-health.webp" width="72" height="72" alt="SPiR Health app icon"><span>SPiR Health</span></li>
+          <li class="icon-card"><img src="assets/fur.webp" width="72" height="72" alt="Fur app icon"><span>Fur</span></li>
+          <li class="icon-card"><img src="assets/roft.webp" width="72" height="72" alt="ROFT app icon"><span>ROFT</span></li>
+          <li class="icon-card"><img src="assets/fieldivo.webp" width="72" height="72" alt="FIELDiVO app icon"><span>FIELDiVO</span></li>
+          <li class="icon-card"><img src="assets/job-app.webp" width="72" height="72" alt="Job App icon"><span>Job App</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="apps">
+    <div class="wrap">
+      <h2>Apps</h2>
+      <p class="sub">Mobile apps I built, starting with the two I'm proudest of.</p>
+      <div class="apps">
+        <article class="app">
+          <img src="assets/splitflap.webp" width="116" height="116" alt="SplitFlap app icon">
+          <div>
+            <h3>SplitFlap</h3>
+            <p>Split-flap display app for TV that shows animated text and images.</p>
+            <div class="stack"><span>Unity</span><span>C#</span><span>Android TV</span></div>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.app.splitflaptv" target="_blank" rel="noopener">Live on Google Play</a>
+          </div>
+        </article>
+        <article class="app b">
+          <img src="assets/spir-health.webp" width="116" height="116" alt="SPiR Health app icon">
+          <div>
+            <h3>SPiR Health</h3>
+            <p>Health app that connects to Apple HealthKit and Android Health Connect and includes an AI health coach.</p>
+            <div class="stack"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>Firebase Cloud Messaging</span></div>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.spir.health" target="_blank" rel="noopener">Live on Google Play</a>
+          </div>
+        </article>
+      </div>
+      <h3 class="mini">Other apps</h3>
+      <ul class="app-list">
+        <li class="app-card">
+          <img src="assets/fur.webp" width="72" height="72" alt="Fur app icon">
+          <div>
+            <h3>Fur</h3>
+            <p>Pet care app with AI scans for pets and their food, plus meal and care tracking.</p>
+            <div class="stack"><span>React Native</span><span>Expo</span><span>Firebase</span></div>
+          </div>
+        </li>
+        <li class="app-card">
+          <img src="assets/roft.webp" width="72" height="72" alt="ROFT app icon">
+          <div>
+            <h3>ROFT</h3>
+            <p>Fitness app with personalized AI workout plans, guided workouts, nutrition tracking and progress tracking.</p>
+            <div class="stack"><span>React Native</span><span>Expo</span><span>Firebase</span></div>
+          </div>
+        </li>
+        <li class="app-card">
+          <img src="assets/fieldivo.webp" width="72" height="72" alt="FIELDiVO app icon">
+          <div>
+            <h3>FIELDiVO</h3>
+            <p>Business management platform for service businesses, covering customers, bookings, jobs, quotes and invoices on web and mobile.</p>
+            <div class="stack"><span>React Native</span><span>Expo</span><span>Next.js</span><span>NestJS</span><span>PostgreSQL</span></div>
+          </div>
+        </li>
+        <li class="app-card">
+          <img src="assets/job-app.webp" width="72" height="72" alt="Job App icon">
+          <div>
+            <h3>Job App</h3>
+            <p>Career and professional networking platform for posting jobs, applying, messaging and hiring, on web and mobile.</p>
+            <div class="stack"><span>React Native</span><span>Expo</span><span>Next.js</span><span>Firebase</span></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <div class="about">
+        <img src="assets/osama-profile.jpg" width="180" height="180" alt="Osama Talat">
+        <p>I am Osama Talat, a senior freelance app developer and team lead based in Pakistan, working with Tecshield. I handle the whole project: design, mobile development, backend and web.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="kicker"><small>Skills</small></div>
+      <h2>What I build with</h2>
+      <p class="sub">Apps, backend, design and web. I handle the whole project, not just one part of it.</p>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Mobile</h3>
+          <ul class="chips">
+            <li>Flutter</li>
+            <li>React Native</li>
+            <li>Expo</li>
+            <li>TypeScript</li>
+            <li>Android and iOS</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <ul class="chips">
+            <li>Backend development</li>
+            <li>Firebase</li>
+            <li>Supabase</li>
+            <li>NestJS</li>
+            <li>PostgreSQL</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <ul class="chips">
+            <li>Web development</li>
+            <li>Next.js</li>
+            <li>React</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Design</h3>
+          <ul class="chips">
+            <li>UI and UX design</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">I also integrate push notifications, in-app purchases, HealthKit and Android Health Connect when a project needs them.</p>
+      <h3 class="mini">Services</h3>
+      <ul class="services">
+        <li>Mobile apps</li>
+        <li>Web apps and SaaS</li>
+        <li>Backend integration</li>
+        <li>UI/UX design</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2>How we work together</h2>
+      <p class="sub">We agree the scope, budget and timeline before any work starts.</p>
+      <ol class="steps">
+        <li>
+          <h3>You send your idea and deadline</h3>
+          <p>Tell me what you want built, your budget and when you need it.</p>
+        </li>
+        <li>
+          <h3>I send a plan and a quote</h3>
+          <p>You get a clear scope, a timeline and a price before any work begins.</p>
+        </li>
+        <li>
+          <h3>I deliver it fast</h3>
+          <p>I build, share progress along the way and hand over the finished project.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Have an app in mind?</h2>
+      <p>Send me your idea, budget and timeline, and I will reply with a plan and a quote.</p>
+    </div>
+    <div class="reach">
+      <a class="btn" href="mailto:osamastar786@gmail.com">Email osamastar786@gmail.com</a>
+      <a class="btn sun" href="https://wa.me/923134244665" target="_blank" rel="noopener">WhatsApp +92 313 4244665</a>
+      <a class="btn ghost" href="https://www.fiverr.com/osama3" target="_blank" rel="noopener">Hire me on Fiverr</a>
+      <a class="btn ghost" href="https://www.upwork.com/freelancers/~01e9617c4bccc3cb2b" target="_blank" rel="noopener">Hire me on Upwork</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Osama Talat, app developer.</span>
+    <span>Based in Pakistan, working with Tecshield.</span>
+  </div>
+</footer>
+
+<div class="lb" id="profile-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="profile-title">
+  <figure>
+    <img src="assets/osama-profile.jpg" width="380" height="380" alt="Osama Talat">
+    <button class="x" type="button" id="close-profile" aria-label="Close profile photo">×</button>
+    <figcaption>
+      <b id="profile-title">Osama Talat</b>
+      <span>App developer</span>
+    </figcaption>
+  </figure>
+</div>
+
+<script>
+(function () {
+  document.documentElement.classList.add("js");
+
+  var toggle = document.getElementById("nav-toggle");
+  var nav = document.getElementById("site-nav");
+  var bar = document.getElementById("bar");
+  var openBtn = document.getElementById("open-profile");
+  var closeBtn = document.getElementById("close-profile");
+  var dialog = document.getElementById("profile-dialog");
+  var lastFocus = null;
+
+  function setMenu(open) {
+    if (!toggle || !nav) return;
+    nav.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "Close" : "Menu";
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      setMenu(toggle.getAttribute("aria-expanded") !== "true");
+    });
+  }
+  if (nav) {
+    nav.addEventListener("click", function (event) {
+      if (event.target.tagName === "A") setMenu(false);
+    });
+  }
+
+  function updateBar() {
+    if (!bar) return;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + "%";
+  }
+  window.addEventListener("scroll", updateBar, { passive: true });
+  window.addEventListener("resize", updateBar);
+  updateBar();
+
+  function openDialog() {
+    if (!dialog) return;
+    lastFocus = document.activeElement;
+    dialog.hidden = false;
+    requestAnimationFrame(function () { dialog.classList.add("in"); });
+    closeBtn.focus();
+    document.body.style.overflow = "hidden";
+  }
+  function closeDialog() {
+    if (!dialog || dialog.hidden) return;
+    dialog.classList.remove("in");
+    dialog.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  if (openBtn) {
+    openBtn.addEventListener("click", function (event) {
+      event.preventDefault();
+      openDialog();
+    });
+  }
+  if (closeBtn) closeBtn.addEventListener("click", closeDialog);
+  if (dialog) {
+    dialog.addEventListener("click", function (event) {
+      if (event.target === dialog) closeDialog();
+    });
+  }
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeDialog();
+      setMenu(false);
+    }
+    if (event.key === "Tab" && dialog && !dialog.hidden) {
+      var focusable = dialog.querySelectorAll("button");
+      if (!focusable.length) return;
+      var first = focusable[0];
+      var last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.documentElement.style.scrollBehavior = "auto";
+  }
+})();
+</script>
+</body>
+</html>
