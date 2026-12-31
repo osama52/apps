@@ -20,7 +20,7 @@ Status key:
 - **[Done] Featured case-study cards** for SplitFlap and SPiR Health, with a "Live on Google Play" badge, tech-stack tags and store buttons.
 - **[Done] Tech stack badges.** Each app shows its stack as mono-font tags, and a "Built with" strip sits under the hero.
 - **[Done] Process section.** Six steps: idea and quote, design, mobile/web/backend development, testing builds, store publishing, and post-launch support.
-- **[Done] Contact panel.** Email, WhatsApp, Fiverr and Upwork, each shown as a large tap target.
+- **[Done] Contact panel.** Email, WhatsApp and Upwork, each shown as a large tap target.
 - **[Done] SEO basics.** Canonical URL, Open Graph and Twitter tags (using the profile photo), `theme-color`, and `Person` JSON-LD structured data.
 - **[Done] Accessibility.**
   - Skip link, `aria-label` on device mockups, a focus-trapped profile dialog, visible focus rings, and colour contrast tuned for AA.
@@ -103,7 +103,7 @@ Showcase videos are being recorded per app.
 ## Analytics — [Next]
 
 - Use privacy-friendly, cookieless analytics: Plausible, Umami, GoatCounter or Cloudflare Web Analytics.
-- Track outbound clicks on Fiverr, Upwork, WhatsApp, email and the store links as goals.
+- Track outbound clicks on Upwork, WhatsApp, email and the store links as goals.
 
 ## Custom domain — [Later]
 
@@ -114,7 +114,7 @@ Showcase videos are being recorded per app.
 
 - **[Next] App Store presence.** Once an app built by Osama is live on the Apple App Store, add its real link. This backs up the publishing service.
 
-- **[Next] Real testimonials.** Add them only once actual client quotes and permission are available. Fiverr and Upwork reviews can be quoted with attribution.
+- **[Next] Real testimonials.** Add them only once actual client quotes and permission are available. Upwork reviews can be quoted with attribution.
 - **[Next] App Store links.** Add them if or when the iOS versions are public.
 - **[Later] Image performance.** Serve AVIF/WebP versions of the profile photo, and higher-resolution (e.g. 320px) app icons for sharper retina rendering.
 - **[Later] Self-hosted fonts.** Self-host Geist and Instrument Serif to remove the Google Fonts request (helps privacy and speed).
