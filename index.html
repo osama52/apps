@@ -239,11 +239,10 @@ html.fine .tags li:hover{transform:translateY(-2px);border-color:var(--line-2);c
 .feature .btn{margin-top:28px;align-self:flex-start}
 .play{width:15px;height:15px}
 
-/* TV frame */
-.tv{position:relative;width:min(100%,440px);z-index:1}
-.tv-frame{aspect-ratio:16/9.4;background:var(--device);border-radius:14px;padding:9px;box-shadow:var(--shadow-lg),inset 0 0 0 1.5px #2b2d33}
-.tv-screen{container-type:inline-size;height:100%;border-radius:6px;background:radial-gradient(ellipse at 50% 30%,#26272d,#0a0a0c 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#f1f1f3;text-align:center;padding:12px}
-/* Showcase video (reusable: TV and phone frames) */
+/* Promo video frames (no device bezel: the ads already include mockups) */
+.promo-frame{position:relative;z-index:1;width:clamp(232px,24vw,272px);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#0a0a0c;border:1px solid var(--line);box-shadow:var(--shadow-lg),0 0 0 1px rgba(17,17,20,.05)}
+.promo-frame.promo-landscape{width:min(100%,440px);aspect-ratio:16/9}
+/* Promo video (reusable clean frames) */
 .media-screen{position:relative;padding:0;overflow:hidden;background:#0a0a0c;display:block}
 .media-screen .video-open,.media-screen video,.media-screen .video-poster{position:absolute;inset:0;width:100%;height:100%}
 .media-screen .video-poster,.media-screen video{object-fit:cover;display:block}
@@ -265,12 +264,11 @@ html.fine .tags li:hover{transform:translateY(-2px);border-color:var(--line-2);c
 .video-sound .on{display:none}
 .video-sound[aria-pressed="true"] .on{display:block}
 .video-sound[aria-pressed="true"] .off{display:none}
-.phone .media-screen{border-radius:38px}
-.phone.phone-video{aspect-ratio:9/15.45}
+.promo-frame.media-screen{border-radius:20px}
 .video-caption{margin:12px 0 0;color:var(--muted);font-size:14px;line-height:1.4;text-align:center}
-.app-card .phone-video{margin:20px auto 0;width:min(100%,196px)}
-.app-card .phone-video img{width:100%;height:100%;max-width:none;border-radius:0;box-shadow:none;object-fit:cover}
-html.fine .app-card:hover .phone-video img{transform:none}
+.app-card .promo-frame{margin:20px auto 0;width:min(100%,220px)}
+.app-card .promo-frame img{width:100%;height:100%;max-width:none;border-radius:0;box-shadow:none;object-fit:cover}
+html.fine .app-card:hover .promo-frame img{transform:none}
 
 /* Video lightbox */
 .vlb{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:20px;background:rgba(8,8,10,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transition:opacity .25s}
@@ -282,10 +280,8 @@ html.fine .app-card:hover .phone-video img{transform:none}
 .vlb-x{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface-2);color:var(--text);font-size:22px;line-height:1;cursor:pointer}
 .vlb-x:hover{border-color:var(--line-2)}
 .vlb video{display:block;width:100%;max-height:calc(100vh - 120px);aspect-ratio:16/9;background:#000;border-radius:14px}
-.vlb.portrait .vlb-panel{width:auto;max-width:100%}
-.vlb.portrait video{width:auto;height:min(80vh,760px);max-width:100%;aspect-ratio:9/16;margin:0 auto}
-
-.tv-stand{width:34%;height:16px;margin:0 auto;background:linear-gradient(var(--line-2),transparent);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);opacity:.9}
+.vlb.is-portrait .vlb-panel{width:auto;max-width:100%}
+.vlb.is-portrait video{width:auto;height:min(80vh,760px);max-width:100%;aspect-ratio:9/16;margin:0 auto}
 
 .app-screen{background:radial-gradient(ellipse at 50% 34%,#0f3b2c 0%,#07140f 62%,#040807 100%);color:#e9f5ef;align-items:center;justify-content:center;text-align:center;padding:40px 18px;gap:12px}
 .ring{position:relative;display:grid;place-items:center}
@@ -295,7 +291,7 @@ html.fine .app-card:hover .phone-video img{transform:none}
 .app-screen p{color:inherit;font-size:12px;opacity:.7;line-height:1.45;max-width:20ch}
 .app-screen ul{display:flex;flex-direction:column;gap:6px;margin-top:10px;width:100%}
 .app-screen li{font-size:11px;font-weight:500;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:6px 10px;transition:transform .6s var(--ease),opacity .5s}
-.feature-media .phone{z-index:1;width:clamp(200px,19vw,224px)}
+.feature-media .promo-frame:not(.promo-landscape){z-index:1;width:clamp(200px,19vw,224px)}
 
 /* Other apps */
 .more-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:72px 0 20px;flex-wrap:wrap}
@@ -436,7 +432,7 @@ footer a:hover{color:var(--text)}
   .hero .phone{animation:float 7s ease-in-out infinite}
   .float-a{animation:float 7s ease-in-out -2s infinite}
   .float-b{animation:float 7s ease-in-out -4.5s infinite}
-  .feature-media .phone{animation:float 8s ease-in-out -1s infinite}
+  .feature-media .promo-frame:not(.promo-landscape){animation:float 8s ease-in-out -1s infinite}
   @keyframes float{50%{translate:0 -9px}}
   .ring::before{animation:ring 3s ease-out infinite}
   .ring::after{animation:ring 3s ease-out 1.5s infinite}
@@ -663,23 +659,18 @@ footer a:hover{color:var(--text)}
         <article class="feature reveal spot">
           <div class="feature-media" data-tilt-area data-anim>
             <!--
-              Reusable showcase video. Put data-video, data-poster and data-video-title on a
-              ".media-screen" inside any device frame (TV: ".tv-screen", phone: ".screen").
-              Add data-video-orientation="portrait" for portrait phone videos so the lightbox
+              Reusable promo video. Put data-video, data-poster and data-video-title on a
+              ".promo-frame.media-screen". Add ".promo-landscape" for 16:9 videos.
+              Add data-video-orientation="portrait" for portrait promo videos so the lightbox
               uses a tall player. The poster <img> and the link are the no-JS fallback; JS adds the
               lazy-loaded muted inline <video>, the sound button and the lightbox. See README.md.
             -->
-            <div class="tv" data-tilt>
-              <div class="tv-frame">
-                <div class="tv-screen media-screen" data-video="assets/videos/splitflap-showcase.mp4" data-poster="assets/videos/splitflap-poster.jpg" data-video-title="SplitFlap showcase">
-                  <a class="video-open" href="assets/videos/splitflap-showcase.mp4" aria-label="Play the SplitFlap showcase video with sound">
-                    <img class="video-poster" src="assets/videos/splitflap-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
-                    <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
-                    <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
-                  </a>
-                </div>
-              </div>
-              <div class="tv-stand"></div>
+            <div class="promo-frame promo-landscape media-screen" data-tilt data-video="assets/videos/splitflap-promo.mp4" data-poster="assets/videos/splitflap-promo-poster.jpg" data-video-title="SplitFlap promo">
+              <a class="video-open" href="assets/videos/splitflap-promo.mp4" aria-label="Play the SplitFlap promo video with sound">
+                <img class="video-poster" src="assets/videos/splitflap-promo-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
+                <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
+              </a>
             </div>
           </div>
           <div class="feature-body">
@@ -700,14 +691,12 @@ footer a:hover{color:var(--text)}
         <article class="feature reveal spot">
           <div class="feature-media green" data-tilt-area data-anim>
             <div data-tilt>
-              <div class="phone phone-video">
-                <div class="screen media-screen" data-video="assets/videos/spir-showcase.mp4" data-poster="assets/videos/spir-poster.jpg" data-video-title="SPiR Health showcase" data-video-orientation="portrait">
-                  <a class="video-open" href="assets/videos/spir-showcase.mp4" aria-label="Play the SPiR Health showcase video with sound">
-                    <img class="video-poster" src="assets/videos/spir-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
-                    <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
-                    <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
-                  </a>
-                </div>
+              <div class="promo-frame media-screen" data-video="assets/videos/spir-promo.mp4" data-poster="assets/videos/spir-promo-poster.jpg" data-video-title="SPiR Health promo" data-video-orientation="portrait">
+                <a class="video-open" href="assets/videos/spir-promo.mp4" aria-label="Play the SPiR Health promo video with sound">
+                  <img class="video-poster" src="assets/videos/spir-promo-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
+                  <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
+                  <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
+                </a>
               </div>
             </div>
             <p class="video-caption">Sleep, daily routines, focus sessions and AI coaching</p>
@@ -739,14 +728,12 @@ footer a:hover{color:var(--text)}
             <div><h4>Fur</h4><span class="platform">Mobile</span></div>
           </header>
           <p>Pet care app with AI scans for pets and their food, plus meal and care tracking.</p>
-          <div class="phone phone-video">
-            <div class="screen media-screen" data-video="assets/videos/fur-showcase.mp4" data-poster="assets/videos/fur-poster.jpg" data-video-title="Fur showcase" data-video-orientation="portrait">
-              <a class="video-open" href="assets/videos/fur-showcase.mp4" aria-label="Play the Fur showcase video with sound">
-                <img class="video-poster" src="assets/videos/fur-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
-                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
-                <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
-              </a>
-            </div>
+          <div class="promo-frame media-screen" data-video="assets/videos/fur-promo.mp4" data-poster="assets/videos/fur-promo-poster.jpg" data-video-title="Fur promo" data-video-orientation="portrait">
+            <a class="video-open" href="assets/videos/fur-promo.mp4" aria-label="Play the Fur promo video with sound">
+              <img class="video-poster" src="assets/videos/fur-promo-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
+              <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
+            </a>
           </div>
           <p class="video-caption">Pet scans, meal logging and daily care</p>
           <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Firebase</li></ul>
@@ -757,20 +744,17 @@ footer a:hover{color:var(--text)}
             <div><h4>ROFT</h4><span class="platform">Mobile and admin panel</span></div>
           </header>
           <p>Fitness app with personalized AI workout plans, guided workouts, nutrition tracking and progress tracking, managed through an admin panel.</p>
-          <div class="phone phone-video">
-            <div class="screen media-screen" data-video="assets/videos/roft-showcase.mp4" data-poster="assets/videos/roft-poster.jpg" data-video-title="ROFT showcase" data-video-orientation="portrait">
-              <a class="video-open" href="assets/videos/roft-showcase.mp4" aria-label="Play the ROFT showcase video with sound">
-                <img class="video-poster" src="assets/videos/roft-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
-                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
-                <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
-              </a>
-            </div>
+          <div class="promo-frame media-screen" data-video="assets/videos/roft-promo.mp4" data-poster="assets/videos/roft-promo-poster.jpg" data-video-title="ROFT promo" data-video-orientation="portrait">
+            <a class="video-open" href="assets/videos/roft-promo.mp4" aria-label="Play the ROFT promo video with sound">
+              <img class="video-poster" src="assets/videos/roft-promo-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
+              <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
+            </a>
           </div>
           <p class="video-caption">Guided workouts, nutrition and progress tracking</p>
           <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Firebase</li></ul>
         </li>
-        <!-- When the FIELDiVO video is ready, add data-video="assets/videos/fieldivo-showcase.mp4" to the next <li class="app-card"> opening tag. Optional data-poster and data-video-title override the derived poster path and the default "FIELDiVO showcase" title. -->
-        <li class="app-card reveal spot">
+        <li class="app-card reveal spot" data-video="assets/videos/fieldivo-promo.mp4" data-poster="assets/videos/fieldivo-promo-poster.jpg">
           <header>
             <img src="assets/fieldivo.webp" width="60" height="60" alt="FIELDiVO app icon">
             <div><h4>FIELDiVO</h4><span class="platform">Mobile, web dashboard and admin</span></div>
@@ -784,14 +768,12 @@ footer a:hover{color:var(--text)}
             <div><h4>Job App</h4><span class="platform">Web and mobile</span></div>
           </header>
           <p>Career and professional networking platform for posting jobs, applying, messaging and hiring, on web and mobile.</p>
-          <div class="phone phone-video">
-            <div class="screen media-screen" data-video="assets/videos/jobapp-showcase.mp4" data-poster="assets/videos/jobapp-poster.jpg" data-video-title="Job App showcase" data-video-orientation="portrait">
-              <a class="video-open" href="assets/videos/jobapp-showcase.mp4" aria-label="Play the Job App showcase video with sound">
-                <img class="video-poster" src="assets/videos/jobapp-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
-                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
-                <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
-              </a>
-            </div>
+          <div class="promo-frame media-screen" data-video="assets/videos/jobapp-promo.mp4" data-poster="assets/videos/jobapp-promo-poster.jpg" data-video-title="Job App promo" data-video-orientation="portrait">
+            <a class="video-open" href="assets/videos/jobapp-promo.mp4" aria-label="Play the Job App promo video with sound">
+              <img class="video-poster" src="assets/videos/jobapp-promo-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
+              <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
+            </a>
           </div>
           <p class="video-caption">Job search, applications and professional networking</p>
           <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Next.js</li><li>Firebase</li></ul>
@@ -989,7 +971,7 @@ footer a:hover{color:var(--text)}
 <div class="vlb" id="video-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="video-title">
   <div class="vlb-panel">
     <div class="vlb-head">
-      <b id="video-title">Showcase video</b>
+      <b id="video-title">Promo video</b>
       <button class="vlb-x" type="button" id="close-video" aria-label="Close video">×</button>
     </div>
     <video controls playsinline preload="none"></video>
@@ -1176,7 +1158,7 @@ footer a:hover{color:var(--text)}
     }
   }
 
-  /* Showcase videos: lazy inline muted loop + accessible lightbox with sound */
+  /* Promo videos: lazy inline muted loop + accessible lightbox with sound */
   var vDialog = $("#video-dialog"), vClose = $("#close-video"), vPlayer = vDialog ? $("video", vDialog) : null;
   var vTitle = $("#video-title"), vLastFocus = null;
   var SOUND_ICONS = '<svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>' +
@@ -1184,7 +1166,7 @@ footer a:hover{color:var(--text)}
 
   function setupVideo(box) {
     var src = box.getAttribute("data-video"), poster = box.getAttribute("data-poster");
-    var title = box.getAttribute("data-video-title") || "Showcase video";
+    var title = box.getAttribute("data-video-title") || "Promo video";
     var link = $(".video-open", box), video = null, sound = null, inView = false;
 
     function play() { if (video && inView && !document.hidden && !(vDialog && !vDialog.hidden)) { var p = video.play(); if (p && p.catch) p.catch(function () {}); } }
@@ -1252,27 +1234,24 @@ footer a:hover{color:var(--text)}
   $$("li.app-card[data-video]").forEach(function (card) {
     var src = card.getAttribute("data-video");
     if (!src || $(".media-screen", card)) return;
-    var poster = card.getAttribute("data-poster") || src.replace("-showcase.mp4", "-poster.jpg");
+    var poster = card.getAttribute("data-poster") || src.replace("-promo.mp4", "-promo-poster.jpg");
     var heading = $("h4", card);
     var name = heading ? heading.textContent.replace(/^\s+|\s+$/g, "") : "";
-    var title = card.getAttribute("data-video-title") || (name + " showcase");
-    var phone = document.createElement("div");
-    phone.className = "phone phone-video";
-    var screen = document.createElement("div");
-    screen.className = "screen media-screen";
-    screen.setAttribute("data-video", src);
-    screen.setAttribute("data-poster", poster);
-    screen.setAttribute("data-video-title", title);
-    screen.setAttribute("data-video-orientation", "portrait");
-    screen.innerHTML = '<a class="video-open" href="' + src + '" aria-label="Play the ' + (name || title) + ' showcase video with sound">' +
+    var title = card.getAttribute("data-video-title") || (name + " promo");
+    var frame = document.createElement("div");
+    frame.className = "promo-frame media-screen";
+    frame.setAttribute("data-video", src);
+    frame.setAttribute("data-poster", poster);
+    frame.setAttribute("data-video-title", title);
+    frame.setAttribute("data-video-orientation", "portrait");
+    frame.innerHTML = '<a class="video-open" href="' + src + '" aria-label="Play the ' + (name || title) + ' promo video with sound">' +
       '<img class="video-poster" src="' + poster + '" width="720" height="1280" alt="" loading="lazy" decoding="async">' +
       '<span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>' +
       '<span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>' +
       "</a>";
-    phone.appendChild(screen);
     var tags = $(".tags", card);
-    if (tags) card.insertBefore(phone, tags);
-    else card.appendChild(phone);
+    if (tags) card.insertBefore(frame, tags);
+    else card.appendChild(frame);
     card.removeAttribute("data-video");
     card.removeAttribute("data-poster");
     card.removeAttribute("data-video-title");
@@ -1284,7 +1263,7 @@ footer a:hover{color:var(--text)}
     vLastFocus = document.activeElement;
     videoBoxes.forEach(function (b) { if (b._pause) b._pause(); });
     vTitle.textContent = title;
-    vDialog.classList.toggle("portrait", !!portrait);
+    vDialog.classList.toggle("is-portrait", !!portrait);
     vPlayer.poster = poster || "";
     vPlayer.muted = false;
     vPlayer.src = src;
