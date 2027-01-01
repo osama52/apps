@@ -172,6 +172,7 @@ h1 .serif{font-size:1.08em;letter-spacing:-.02em}
 .s-roft{--s-bg:linear-gradient(180deg,#f6fbe0,#e2f2a6);--s-fg:#1c2305;--s-chip:rgba(28,35,5,.07)}
 .s-fieldivo{--s-bg:linear-gradient(180deg,#21396a,#0e1d3b);--s-fg:#eef3ff;--s-chip:rgba(255,255,255,.09)}
 .s-job{--s-bg:linear-gradient(180deg,#eef2f8,#d9e2f0);--s-fg:#0f1d33;--s-chip:rgba(15,29,51,.07)}
+.s-ordo{--s-bg:linear-gradient(180deg,#eef6ff,#d6e8ff);--s-fg:#0c2344;--s-chip:rgba(12,35,68,.07)}
 .slide-dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:5px;z-index:4}
 .slide-dots i{width:5px;height:5px;border-radius:999px;background:currentColor;opacity:.28;transition:width .4s var(--ease),opacity .4s}
 .slide-dots i.on{width:16px;opacity:.7}
@@ -560,7 +561,7 @@ footer a:hover{color:var(--text)}
           <a class="btn btn-secondary magnetic" href="#apps">See my apps</a>
         </div>
         <div class="stats">
-          <div class="stat"><b data-count="6">6</b><span>apps featured</span></div>
+          <div class="stat"><b data-count="7">7</b><span>apps featured</span></div>
           <div class="stat live"><b data-count="2">2</b><span>live on Google Play</span></div>
           <div class="stat"><b data-count="2">2</b><span>on web and mobile</span></div>
         </div>
@@ -568,7 +569,7 @@ footer a:hover{color:var(--text)}
 
       <div class="hero-visual" data-anim data-tilt-area>
         <div data-tilt>
-          <div class="phone" id="hero-phone" role="img" aria-label="Phone mockup cycling through the six featured apps: SplitFlap, SPiR Health, Fur, ROFT, FIELDiVO and Job App">
+          <div class="phone" id="hero-phone" role="img" aria-label="Phone mockup cycling through the seven featured apps: SplitFlap, SPiR Health, Fur, ROFT, FIELDiVO, Job App and Ordo">
             <div class="screen" aria-hidden="true">
               <div class="slide home active" data-dots="light" data-toast-title="Live on Google Play" data-toast-text="SplitFlap and SPiR Health" data-toast-icons="assets/splitflap.webp,assets/spir-health.webp">
                 <p class="home-label">Selected apps</p>
@@ -579,6 +580,7 @@ footer a:hover{color:var(--text)}
                   <li><img src="assets/roft.webp" width="58" height="58" alt=""><span>ROFT</span></li>
                   <li><img src="assets/fieldivo.webp" width="58" height="58" alt=""><span>FIELDiVO</span></li>
                   <li><img src="assets/job-app.webp" width="58" height="58" alt=""><span>Job App</span></li>
+                  <li><img src="assets/ordo.webp" width="58" height="58" alt=""><span>Ordo</span></li>
                 </ul>
                 <div class="home-card">
                   <img src="assets/osama-avatar.jpg" width="36" height="36" alt="">
@@ -615,7 +617,12 @@ footer a:hover{color:var(--text)}
                 <b>Job App</b><small>Web and mobile</small>
                 <ul><li>Post jobs and apply</li><li>Messaging</li><li>Hiring</li></ul>
               </div>
-              <div class="slide-dots dots-light" hidden><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="slide app-slide s-ordo" data-dots="light" data-toast-title="Ordo" data-toast-text="Personal document vault with AI answers" data-toast-icons="assets/ordo.webp">
+                <img src="assets/ordo.webp" width="76" height="76" alt="" loading="lazy">
+                <b>Ordo</b><small>Personal document vault</small>
+                <ul><li>Scan, upload and OCR</li><li>AI answers about documents</li><li>Due-date reminders</li></ul>
+              </div>
+              <div class="slide-dots dots-light" hidden><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
             </div>
           </div>
         </div>
@@ -719,7 +726,7 @@ footer a:hover{color:var(--text)}
 
       <div class="more-head reveal">
         <h3>Other apps</h3>
-        <p>Mobile apps, web dashboards and admin panels across four more products.</p>
+        <p>Mobile apps, web dashboards and admin panels across five more products.</p>
       </div>
       <ul class="app-grid" data-stagger>
         <li class="app-card reveal spot">
@@ -777,6 +784,22 @@ footer a:hover{color:var(--text)}
           </div>
           <p class="video-caption">Job search, applications and professional networking</p>
           <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>Next.js</li><li>Firebase</li></ul>
+        </li>
+        <li class="app-card reveal spot">
+          <header>
+            <img src="assets/ordo.webp" width="60" height="60" alt="Ordo app icon">
+            <div><h4>Ordo</h4><span class="platform">Mobile</span></div>
+          </header>
+          <p>Personal document vault for bills, IDs, warranties and medical papers, with scanning, OCR text extraction, AI answers about your documents and due-date reminders.</p>
+          <div class="promo-frame media-screen" data-video="assets/videos/ordo-promo.mp4" data-poster="assets/videos/ordo-promo-poster.jpg" data-video-title="Ordo promo" data-video-orientation="portrait">
+            <a class="video-open" href="assets/videos/ordo-promo.mp4" aria-label="Play the Ordo promo video with sound">
+              <img class="video-poster" src="assets/videos/ordo-promo-poster.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span>
+              <span class="video-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Watch with sound</span>
+            </a>
+          </div>
+          <p class="video-caption">Document vault, OCR search, AI answers and reminders</p>
+          <ul class="tags" aria-label="Tech stack"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Firebase</li><li>OpenAI</li></ul>
         </li>
       </ul>
     </div>

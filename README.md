@@ -41,7 +41,7 @@ Videos live in `assets/videos/`. The promo files already include their own devic
 ## Files
 
 - `index.html` — page markup, styles, and scripts
-- `assets/` — profile photos and the six app icons
+- `assets/` — profile photos and the seven app icons
 - `assets/videos/` — promo videos and poster images
 - `IDEAS.md` — implemented features and future improvement ideas
 - `.gitignore` — ignores `.DS_Store`
